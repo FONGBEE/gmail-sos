@@ -1,4 +1,6 @@
-# Gmail SOS · 舅妈舅舅我｜复制到聊天就能用
+# Gmail SOS · 舅妈舅舅我｜Gmail 注册排查通用提示词
+
+[晓峰 Xiaofeng](https://www.dingxiaofeng.com/) 整理的 AI 对话版。手机收不到验证码、忘记谷歌账号或 Antigravity 登录不上，都可以从你看到的提示开始。
 
 适用于豆包、WorkBuddy、Gemini、ChatGPT 和 Claude 的普通对话。**复制下方整个文本框**，粘贴到新对话，末尾加上你看到的提示。也可以[打开纯文本](https://raw.githubusercontent.com/FONGBEE/gmail-sos/main/downloads/gmail-sos.txt)全选复制。无需安装或登录 GitHub。
 

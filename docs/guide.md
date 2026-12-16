@@ -1,8 +1,10 @@
 <a id="top"></a>
 
-# Gmail SOS · 舅妈舅舅我
+# Gmail 注册不了？Google 账号和 Antigravity 登录排查表
 
-**Gmail 注册、Google 账号与 Antigravity 自查表**　按屏幕提示点选。每条建议后面都附有帮助或技术文档。界面可能因产品、账号和设备而异。
+**Gmail SOS · 舅妈舅舅我**　由 [晓峰 Xiaofeng（FONGBEE）](https://www.dingxiaofeng.com/) 整理。40 种情况按页面提示分类，附官方帮助和技术文档。
+
+**从报错开始**　[+86 手机号验证失败](#phone-rejected) · [Gmail 收不到验证码](#sms-missing) · [扫码后短信发不出去](#qr-send-failed) · [谷歌账号地区不对](#country-association) · [Antigravity 登录转圈](#antigravity-login) · [not eligible](#antigravity-eligibility)
 
 **以前有账号？** 先试试[找回登录邮箱](https://accounts.google.com/signin/usernamerecovery)或[恢复 Google 账号](https://accounts.google.com/signin/recovery)。仍有设备登录着时先不要退出。
 

@@ -1,8 +1,10 @@
-# Gmail SOS · 舅妈舅舅我
+# Gmail SOS · 舅妈舅舅我｜Gmail 注册与谷歌账号找回
 
-![Gmail SOS「舅妈舅舅我」—— Gmail 注册与 Google 账号排查助手](assets/gmail-sos.svg)
+![晓峰的 Gmail SOS「舅妈舅舅我」开源排查工具](assets/gmail-sos.svg)
 
-**Gmail 注册不了，谷歌账号验证失败？** 先看是 +86 号码被拒、收不到验证码，还是扫码后发不出短信。Gmail 已经能收邮件，也可以继续查账号地区、Antigravity 登录、Gemini 和 AI Studio 的使用条件。
+**Gmail 注册不了？** 看到「[此电话号码无法用于进行验证](docs/guide.md#phone-rejected)」，先查号码。页面让你输入验证码，就查[为什么收不到短信](docs/guide.md#sms-missing)。扫码后手机自动打开了短信编辑器？这次要查的是[短信为什么发不出去](docs/guide.md#qr-send-failed)。
+
+我是[晓峰 Xiaofeng（FONGBEE）](https://github.com/FONGBEE)，做外贸，也做 [AI 实战工具](https://www.dingxiaofeng.com/)。Gmail SOS 是我做的免费开源 AI Skill，收录了 Google 账号注册、+86 手机验证、旧账号找回和 Antigravity 登录的 40 种常见问题。
 
 **[复制通用版给 AI](docs/universal.md)**　豆包、WorkBuddy、Gemini、ChatGPT、Claude 都可以从普通对话开始。无需安装。
 
@@ -10,13 +12,11 @@
 
 **[下载互动排查工具](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)**　·　[按报错查 40 种情况](docs/guide.md)　·　[下载 AI Skill](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos.zip)
 
-**不知道从哪查**，下载互动版，解压后用浏览器打开 `gmail-sos.html`，跟着问题一步步选。自查在本机完成，无需安装 AI，也不会读取你的 Google 账号。打开官方链接需要联网。
-
-**已有明确报错**，直接点下表。想请 AI 接着查，可把自查摘要交给它。在支持浏览器操作的客户端里，你还可以授权 AI 实际核对指定的设置页。
+下载互动版，解压后用浏览器打开 `gmail-sos.html`，跟着问题一步步选。自查在本机完成，无需安装 AI，也不会读取你的 Google 账号。打开官方链接需要联网。
 
 本项目独立开源，与 Google 无隶属关系。**排查建议不保证解决问题。** 注册、验证、地区更正和服务资格均以 Google 官方要求及审核结果为准。
 
-## 先找你看见的提示
+## Gmail 注册失败、账号登录不了，该查哪一步？
 
 | 卡在哪一步 | 选最接近的情况 |
 | --- | --- |
@@ -30,7 +30,7 @@
 | Antigravity（反重力） | [浏览器成功但客户端还在转圈](docs/guide.md#antigravity-login) · [not eligible 或地区不支持](docs/guide.md#antigravity-eligibility) · [扫码或年龄验证](docs/guide.md#antigravity-verification) |
 | Antigravity 报错 | [invalid_grant](docs/guide.md#antigravity-grant) · [EOF](docs/guide.md#antigravity-eof) · [context deadline exceeded](docs/guide.md#antigravity-timeout) · [Reset Onboarding](docs/guide.md#antigravity-reset) |
 
-## 还记得以前的邮箱吗？
+## 忘了 Gmail 邮箱地址或密码，怎么找回旧的 Google 账号？
 
 - **忘了地址。** 旧手机如果还登录着，先点头像查看邮箱，别急着退出。仍然找不到，就在 Google 的[找回登录地址](https://accounts.google.com/signin/usernamerecovery)页面，用关联的手机号或辅助邮箱和登记的全名验证身份。
 - **记得地址，忘了密码或换了手机。** 在常用设备、浏览器和地点打开[账号恢复页](https://accounts.google.com/signin/recovery)。最近误删的账号也可以尽快尝试，能否恢复以 Google 结果为准。
@@ -38,7 +38,7 @@
 
 只有你本人能完成身份验证。请勿向 AI、社群或任何代办人员发送验证码、旧密码、恢复链接或匹配列表。详见 [Google 恢复帮助](https://support.google.com/accounts/answer/7682439?hl=zh-Hans)。
 
-## 先分清账号进度和网络环境
+## 谷歌账号注册一直转圈，怎么判断是不是网络或 VPS 的问题？
 
 | 账号进度 | 先确认什么 |
 | --- | --- |
@@ -52,15 +52,21 @@
 
 **自有 VPS 的机房所在地不能当作你的住址。** 即使服务器只归你使用，也不能据此判断 Google 账号的关联地区或某项服务的使用资格。
 
-## 手机验证卡住了，先看短信方向
+## +86 手机号验证失败，为什么 Gmail 收不到验证码？
 
-**还没发就被拒。** 如果提示「此电话号码无法用于进行验证」，先核对国家或地区代码和号码。页面已经单列 `+86` 时，检查号码框里有没有重复填写区号。
+### 此电话号码无法用于进行验证
+
+先核对国家或地区代码和号码。页面已经单列 `+86` 时，检查号码框里有没有重复填写区号。
 
 号码无误、提示依旧时，[Google 的电话验证帮助](https://support.google.com/accounts/answer/114129?hl=zh-Hans)建议换一个你有权使用的号码。没有合适号码、页面也没提供其他方式时先停下。若只显示[「请稍后重试」](docs/guide.md#retry-later)，目前还无法判断号码是否已达验证上限。
 
-**页面让你输入验证码。** 在自己手机上核对收信卡和拦截箱，等几分钟。若页面提供「接听电话」，可以试用语音验证。
+### Google 提示已发送验证码，手机没收到短信
 
-**扫码后打开了短信编辑器。** 先确认是你刚在 Google 官方页面发起的流程，再核对发信卡、目标和资费。不确定就取消。若手机显示「已发送」，回到最初的电脑页面查看结果。页面还在等时，别连续重发。
+核对页面上的号码尾号、手机实际使用的收信卡和拦截箱，等几分钟。若页面提供「接听电话」，可以试用语音验证。
+
+### 注册 Gmail 扫码后发不出短信，或已发送但电脑还在等
+
+如果手机打开了短信编辑器，先确认是你刚在 Google 官方页面发起的流程，再核对发信卡、目标和资费。不确定就取消。若手机显示「已发送」，回到最初的电脑页面查看结果。页面还在等时，别连续重发。
 
 **联系运营商时可以这样问**，选符合你情况的一句即可。
 
@@ -76,7 +82,20 @@
 - **反复要求验证身份。** [先分清登录和修改设置](docs/guide.md#verification-loop)。若显示尝试过多，按提示暂停。仅凭失败次数没法判断 IP 被封。
 - **明确写着账号已停用。** 从[官方停用说明](https://support.google.com/accounts/answer/40695?hl=zh-Hans)查看能否申诉。已提交就先看通知，部分违规的申诉审核有次数上限。
 
-## Gmail 正常，为什么 Antigravity 登录不上？
+## 谷歌账号怎么改地区？付款地址改成英文有用吗？
+
+**把地址翻译成英文不会改变国家。** 如果 Gmail 能用，只有 Gemini、AI Studio 或 Antigravity 报地区错误，先确认是哪个产品、哪个账号在报错，再核对这些地方。
+
+| 你要确认的事 | 去哪里看 |
+| --- | --- |
+| 付款资料的国家或账单地址 | [Google 付款资料说明](https://support.google.com/googlepay/answer/7644076?hl=zh-Hans#changecountry) |
+| 账号关联地区 | 登录目标账号，在 [Google 服务条款](https://policies.google.com/terms?hl=zh-CN) 看「国家/地区版本」 |
+| 提交过更正申请，有没有生效 | [按确认页或通知复查](docs/guide.md#country-pending)，再回原产品复测 |
+| 只有 Google Play 商店国家不对 | [核对 Play 商店的设置和资格](docs/guide.md#play-country) |
+
+仅当账号关联与真实居住地不符、确认没有待处理申请时，再看[官方更正流程](docs/guide.md#country-association)。不要按 VPS 的机房地址填表。AI 可在授权范围内协助核对，最后由你本人确认和提交。
+
+## Gmail 正常，为什么 Antigravity（反重力）登录不上？
 
 **浏览器提示成功，IDE 还在转圈。** 回到发起登录的那个窗口，确认客户端有没有显示目标账号。桌面 App 的 Back 按钮只在相应界面适用。独立 IDE、扩展或远程桌面先核对登录会话。不要把回调网址或授权码发给 AI。[查看登录排查](docs/guide.md#antigravity-login)
 
@@ -84,7 +103,7 @@
 
 **弹出二维码。** 先看要求确认登录、发送短信还是验证年龄。需要年龄验证时，由本人按页面说明选择可用方式。请勿将二维码、证件或自拍发送到聊天或讨论区。[查看具体操作](docs/guide.md#antigravity-verification)
 
-## 用豆包、WorkBuddy、Gemini、ChatGPT 或 Claude 排查
+## 如何在豆包、WorkBuddy、Gemini、ChatGPT 和 Claude 使用 Gmail SOS？
 
 **最简单的用法**　打开[通用对话版](docs/universal.md)，复制整段文字，粘贴到任一平台，再加一句自己的情况。只写设备、步骤和脱敏报错。下载的互动工具里也能点「问 AI」复制。报错已经选好，就点「复制当前排查给 AI」，连同相关步骤和依据一起带走。
 
@@ -159,14 +178,16 @@
 
 **请保护好账号。** 不要把手机号、密码、验证码、短信正文、验证链接、登录二维码或未打码的截图发到聊天、社群或 GitHub。这个项目不提供代注册、接码或绕过验证的服务。
 
-## 作者
+## 关于作者晓峰（FONGBEE）
 
-我是[晓峰](https://github.com/FONGBEE)，做外贸，也做 AI 工具。我把这些报错分开整理，希望你遇到问题时能找到具体的下一步，少做几次无效尝试。
+客户等着收报价，邮箱却登录不了，谁都会着急。我做 Gmail SOS，是希望你跟着页面上那一句报错，就能找到下一步。我还在分享怎么用 AI 做[海外客户背调](https://github.com/FONGBEE/osint-agent)和外贸获客。
 
 帮你找到原因了？欢迎给 [Gmail SOS 点个 Star](https://github.com/FONGBEE/gmail-sos)，下次好找。想看我继续做哪些工具，可以在 [GitHub 关注晓峰](https://github.com/FONGBEE)，或来 [www.dingxiaofeng.com](https://www.dingxiaofeng.com/) 看 AI 和外贸实战。
 
 <a href="assets/community.png"><img src="assets/community.png" alt="晓峰免费社群二维码，与 Google 验证无关" width="156"></a>
 
 **晓峰的免费社群，自愿加入。** 这个二维码与 Google 验证无关，使用工具无需加群。手机上可以[打开二维码大图](assets/community.png)保存到相册，再用微信扫一扫从相册识别。
+
+*Gmail SOS by Xiaofeng is an open-source AI skill for Gmail signup, phone verification, Google Account recovery and Antigravity sign-in.*
 
 项目采用 [MIT 许可证](LICENSE)。发现页面有变化，欢迎提交去掉个人信息的报错原文和相关官方帮助链接。
