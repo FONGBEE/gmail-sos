@@ -2,11 +2,11 @@
 
 # Gmail SOS · 舅妈舅舅我
 
-**Gmail 注册与 Google 账号地区自查表**　按屏幕提示点选。每条建议后面都附有官方资料。界面可能因产品、账号和设备而异。
+**Gmail 注册、Google 账号与 Antigravity 自查表**　按屏幕提示点选。每条建议后面都附有帮助或技术文档。界面可能因产品、账号和设备而异。
 
 **以前有账号？** 先试试[找回登录邮箱](https://accounts.google.com/signin/usernamerecovery)或[恢复 Google 账号](https://accounts.google.com/signin/recovery)。仍有设备登录着时先不要退出。
 
-资料核对日期 2026-12-16　·　[下载互动自查页](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)　·　[安装与说明](../README.md)
+资料核对日期 2026-12-16　·　[下载互动自查页](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)　·　[复制给 AI](universal.md)　·　[安装与说明](../README.md)
 
 **保护你的账号**　验证、登录和提交都在 Google 官方页面完成。不要把号码、验证码或扫码页面发给别人。
 
@@ -27,6 +27,7 @@
 - [页面说已发送验证码，手机却没收到](#sms-missing)
 - [号码格式无效，或不知道 +86 怎么填](#phone-format)
 - [只提示「尝试次数过多」或「请稍后重试」](#retry-later)
+- [注册 Gmail 能跳过手机号验证吗？](#phone-optional)
 
 **扫码与主动短信**
 
@@ -54,6 +55,18 @@
 - [登录时明确提示「您的账号已停用」](#account-disabled)
 - [能用 Gmail，Gemini 却提示地区或账号不可用](#gemini)
 - [AI Studio 打不开、提示 403 或跳到地区列表](#ai-studio)
+- [一直提示「请验证您的身份」，验证完又回到原页](#verification-loop)
+- [账号停用申诉审核中，或提示申诉未获批准](#disabled-appeal)
+
+**Antigravity 登录与验证**
+
+- [Antigravity 登录转圈，浏览器成功但客户端没反应](#antigravity-login)
+- [Antigravity 提示 not eligible、地区不支持或 Detected location CN](#antigravity-eligibility)
+- [Antigravity 扫码、年龄或自拍视频验证过不去](#antigravity-verification)
+- [Antigravity 登录显示 invalid_grant](#antigravity-grant)
+- [Antigravity 登录或连接出现 EOF / unexpected EOF](#antigravity-eof)
+- [Antigravity 显示 context deadline exceeded 或登录超时](#antigravity-timeout)
+- [看到 Reset Onboarding，要不要重置登录引导？](#antigravity-reset)
 
 ## 注册与页面
 
@@ -229,14 +242,28 @@ Google 对每个号码能创建的账号数设有限制，无法仅凭这句提�
 
 一般性的重试提示没有指明某个手机号的验证次数已耗尽。
 
-1. 暂停发送和刷新。页面若标出可重试的时间，按页面安排。
-2. 稍后从官方入口继续，先看是否已进入账号，避免重复创建。如果出现更具体的提示，按新提示处理。
+1. 先停下，别反复发送或刷新。页面若标出可重试的时间，按页面安排。
+2. 若提示里特指「此电话号码」，请改查号码限制。若写的是账号停用，按停用通知处理。
 
-**下一步**　仍只有同一句提示时先停止尝试。只记录出现在哪一步和去掉个人信息的报错文字。
+**下一步**　稍后继续时，先看是否已经进入账号。没有明确时间就别反复刷新测试，单凭这条提示也无法判断 IP 被封。
 
 > 这是按当前提示采取的保守做法。没有找到适用于所有注册失败的统一冷却时间。
 
 [电话验证与两类号码限制](https://support.google.com/accounts/answer/114129?hl=zh-Hans) · [创建 Google 账号](https://support.google.com/accounts/answer/27441?hl=zh-Hans)　[回到目录](#top)
+
+<a id="phone-optional"></a>
+
+### 注册 Gmail 能跳过手机号验证吗？
+
+先看页面是在邀请添加联系电话，还是明确要求完成验证。这两步容易看混。
+
+1. 若标了「可选」或给出「跳过」「暂不」，按页面选择即可。以后可在账号设置里补充恢复方式。
+2. 若提示必须验证才能继续，只选本次页面提供且你能使用的方法。换用现有邮箱创建 Google 账号也可能需要验证。
+3. 没有可用选项时先暂停。曾经注册过的人可以先找回原账号，无需反复开新号。
+
+**下一步**　没看到跳过按钮就不要反复刷新。别请人代扫或代收验证码，也没有保证免验证的设备或网络。
+
+[创建 Google 账号](https://support.google.com/accounts/answer/27441?hl=zh-Hans) · [电话验证与两类号码限制](https://support.google.com/accounts/answer/114129?hl=zh-Hans) · [找回 Google 账号或 Gmail](https://support.google.com/accounts/answer/7682439?hl=zh-Hans)　[回到目录](#top)
 
 ## 扫码与主动短信
 
@@ -363,9 +390,9 @@ Google 对每个号码能创建的账号数设有限制，无法仅凭这句提�
 
 **下一步**　不要重复提交相同请求或反复创建支付资料。没有确认记录时，先核对原申请入口和账号，不能据此认定已通过。
 
-> Google 提到迁居后系统自动更新可能需要约一年。这个说明不代表申请审核时间，也没有公开保证半小时内生效。
+> Google 提到迁居后系统自动更新可能需要约一年。这句话说的是自动更新。申请能否重提、何时重提，按你收到的通知和表单提示判断，不能据此推算一年只能申请一次或一小时内会获批。
 
-[账号关联地区的判定与更正](https://policies.google.com/faq?hl=zh-CN) · [Google 条款与国家/地区版本](https://policies.google.com/terms?hl=zh-CN) · [申请更正关联地区（需登录）](https://policies.google.com/country-association-form)　[回到目录](#top)
+[账号关联地区的判定与更正](https://policies.google.com/faq?hl=zh-CN) · [Google 条款与国家/地区版本](https://policies.google.com/terms?hl=zh-CN)　[回到目录](#top)
 
 <a id="play-country"></a>
 
@@ -477,6 +504,7 @@ Google 可能暂缓处理恢复请求。正在等待不等于账号已恢复，�
 
 1. 由账号所有者在浏览器中登录目标 Google 账号，查看具体停用说明。
 2. 如果整个账号已停用且能看到「发起申诉」，按提示提供真实情况。若只有一个产品受限，使用该产品的帮助或申诉入口。
+3. 申诉待处理时保留通知。若申诉被拒，先读可否再申诉和还缺什么。仅在入口允许、能补充真实新信息时再由本人处理。
 
 **下一步**　提交后按通知处理。部分违规类型有申诉审核次数上限，不要反复提交相同内容。
 
@@ -509,3 +537,128 @@ Gemini 网页版和移动应用各有适用地区与账号条件，能登录 Gma
 **下一步**　不要为消除 403 反复注册 Gmail，也不要向他人发送 API 密钥、身份证件或验证信息。
 
 [AI Studio 与 Gemini API 支持地区](https://aistudio.google.com/docs/available-regions?hl=en) · [AI Studio 访问与报错排查](https://aistudio.google.com/docs/troubleshoot-ai-studio)　[回到目录](#top)
+
+<a id="verification-loop"></a>
+
+### 一直提示「请验证您的身份」，验证完又回到原页
+
+先判断是登录不进去，还是已经登录、改设置时再次被要求验证。单看这句话无法判定账号已停用。
+
+1. 还有设备登录着就保留它。确认是你发起的操作，陌生确认请求一律拒绝。
+2. 卡在登录时，用常用设备和浏览器，看「尝试其他方式」里有没有自己已设置的方式。没有可用方式，再由本人走账号恢复。
+3. 若能进入 Gmail，只有改密码、付款或其他敏感操作受阻，按那项操作的安全提示和期限处理。只有某个应用失败，转查那个应用。
+
+**下一步**　停在重复出现的第一条提示，记下不含个人信息的原文和所在步骤。只有明确写着整个账号已停用才走停用申诉。
+
+[两步验证常见问题](https://support.google.com/accounts/answer/185834?hl=zh-Hans) · [敏感操作时再次验证](https://support.google.com/accounts/answer/7162782?hl=zh-Hans) · [打开 Google 账号恢复页](https://accounts.google.com/signin/recovery) · [保护可能被盗用的账号](https://support.google.com/accounts/answer/6294825?hl=zh-Hans)　[回到目录](#top)
+
+<a id="disabled-appeal"></a>
+
+### 账号停用申诉审核中，或提示申诉未获批准
+
+先看通知写的是整个 Google 账号、某一项产品，还是地区更正申请。只有第一种适用这里。
+
+1. 由本人从浏览器进入 Google 账号，按停用说明查看申诉状态。若还在审核，保存确认信息，按通知等待。
+2. 未获批准时先查看是否仍有申诉入口。部分违规最多只审核两次，具体以 Google 对这次申诉的提示为准。
+3. 入口允许且有新信息时，说明实际时间、做过什么、看见什么，以及可核实的补充事实。不要编造原因，不要把通知原文、证件或登录资料贴给 AI。
+
+**下一步**　若已达审核上限，停止重复提交。如页面允许下载部分数据，按官方说明由本人处理。单位或学校管理的账号请联系管理员。
+
+[账号停用与申诉](https://support.google.com/accounts/answer/40695?hl=zh-Hans)　[回到目录](#top)
+
+## Antigravity 登录与验证
+
+<a id="antigravity-login"></a>
+
+### Antigravity 登录转圈，浏览器成功但客户端没反应
+
+先看哪一端停住了。浏览器显示授权完成，还要回到最初发起登录的客户端看账号是否出现。
+
+1. 分清桌面 App、独立 IDE、编辑器扩展或命令行。先保存工作，核对当前版本和所选账号。企业账号还要确认客户端和组织授权。
+2. 桌面 App 没打开浏览器时，若有 Copy sign-in link，只粘贴到自己可信的浏览器。不要把链接、回调地址或授权码发到聊天。
+3. 若浏览器已成功，回到原窗口。桌面 App 仍在等且提供 Back 时，确认无频率限制后可退回并重新发起一次。独立 IDE 或扩展按自己的登录面板操作，尤其注意远程桌面和本机是否为同一会话。
+
+**下一步**　以客户端显示目标账号且能继续为准。仍无变化就停下，记录客户端类型、版本、系统和脱敏提示，使用应用内登录帮助或官方支持。
+
+[Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 各客户端登录方式](https://antigravity.google/docs/install/) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)
+
+<a id="antigravity-eligibility"></a>
+
+### Antigravity 提示 not eligible、地区不支持或 Detected location CN
+
+先核对正在登录的账号和产品资格。已经付费，仍要满足该客户端的账号类型、年龄与地区要求。
+
+1. 个人账号对照 Antigravity 官方可用地区，确认实际使用地、年龄资格和同一账号条款页的「国家/地区版本」。应用显示的检测位置与条款版本要分开记录。
+2. 单位或学校账号请管理员确认支持的客户端、组织许可和服务开关。不要为排查重复订购会员。
+3. 若条款关联与实际居住地确实不符，先核对有没有提交过更正，再按官方流程如实申请。仅付款地址是中文或 VPS 在别处，不构成申请依据。
+
+**下一步**　若所在地区暂不支持，就停在资格这一步。若均符合但应用仍报错，保留脱敏的检测结果和时间向官方反馈。申请获批后仍要复测原服务。
+
+[Antigravity 账号、年龄和可用地区](https://antigravity.google/docs/faq/) · [Google 条款与国家/地区版本](https://policies.google.com/terms?hl=zh-CN) · [账号关联地区的判定与更正](https://policies.google.com/faq?hl=zh-CN) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)
+
+<a id="antigravity-verification"></a>
+
+### Antigravity 扫码、年龄或自拍视频验证过不去
+
+先看页面要求确认登录、验证年龄，还是发送短信。二维码本身不能说明是哪一种验证。
+
+1. 只处理自己刚在官方客户端发起的请求。若是登录确认，先核对登录账号、设备和请求，再由本人按手机提示操作。若进入短信编辑器，先确认来源与资费。
+2. 若明确提示年龄，Antigravity 当前要求年满 18 岁。符合条件的用户从官方 FAQ 的年龄验证入口进入，仅选页面列出的本人可用方式。不符合年龄要求就停止。
+3. 自拍、视频、证件和银行卡只在本人核实过的官方验证流程中处理。没有可接受的选项，可退出查看帮助，别把这些材料、二维码或验证码发给别人。
+
+**下一步**　Google 显示验证完成后回到原客户端看结果。仍循环时只记录卡住的环节和脱敏提示，联系官方支持，不反复上传身份材料。
+
+[Antigravity 账号、年龄和可用地区](https://antigravity.google/docs/faq/) · [Google 年龄验证方式](https://support.google.com/accounts/answer/10071085?hl=zh-Hans) · [登录时扫码帮助](https://support.google.com/accounts/answer/9283368?hl=zh-Hans) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)
+
+<a id="antigravity-grant"></a>
+
+### Antigravity 登录显示 invalid_grant
+
+这类 Google 授权错误可能涉及授权码或令牌失效、撤销或请求不匹配。仅凭错误名无法认定账号被封。
+
+1. 确认错误发生在首次登录、浏览器返回时，还是原先已登录的客户端再次使用时。不要复制完整错误链接、令牌或日志。
+2. 结束过期的登录流程。没有重试限制时，从原客户端用正确账号发起一次新的官方登录，只完成刚刚发起的那一次，别重复使用旧标签页的链接。
+
+**下一步**　仍显示同一错误就停下。向官方支持说明客户端版本、发生阶段和错误名。组织账号一并向管理员核对权限，勿手改授权参数或清空凭据。
+
+[Google 授权错误说明](https://developers.google.com/identity/openid-connect/reference) · [Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)
+
+<a id="antigravity-eof"></a>
+
+### Antigravity 登录或连接出现 EOF / unexpected EOF
+
+EOF 表示读到输入结尾。若出现 unexpected EOF，表示读取比预期更早结束。先看它发生在哪一步，单个词无法定位网络、服务器或文件问题。
+
+1. 只记出错动作和紧邻的脱敏文字。若在读取本地文件时报错，先确认文件或下载是否完整，保留原件。若发生在登录或网络请求时，再查连接。
+2. 连接类问题先看同一台机器的浏览器能否加载官方帮助。公司网络请管理员核对客户端连接。远程桌面要在远端检查，避免拿手机结果替代。
+
+**下一步**　浏览器能打开帮助页只说明该页可达。持续中断时把客户端版本、出错步骤、时间和错误词交给官方支持，勿发送原始日志、项目内容或凭据。
+
+[Go 文档中的 EOF 含义](https://pkg.go.dev/io#EOF) · [Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)
+
+<a id="antigravity-timeout"></a>
+
+### Antigravity 显示 context deadline exceeded 或登录超时
+
+这表示操作超过了等待期限。浏览器完成授权后，客户端与服务之间的请求仍可能超时。
+
+1. 先分清浏览器还没打开、网页卡住，还是已经显示成功但 App 在等待。记下错误发生的时间和位置。
+2. 保存工作，核对当前版本。公司网络或自有 VPS 上，由管理员或本人按官方网络说明核对应用实际使用的连接，浏览器和客户端的设置可能不同。
+3. 结束正在进行的验证后，如有条件，用同一设备、同一浏览器、同一个公开帮助页在可信网络作一次对照，无需再次登录。
+
+**下一步**　不要反复授权、关闭安全防护或猜测 IP 被封。连续超时请将产品版本、脱敏错误和对照结果交给管理员或官方支持。
+
+[Go 文档中的超时含义](https://pkg.go.dev/context#DeadlineExceeded) · [Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)
+
+<a id="antigravity-reset"></a>
+
+### 看到 Reset Onboarding，要不要重置登录引导？
+
+Reset Onboarding 是某些界面或教程提到的操作名。先确认原始错误，不能把它当作所有版本的通用修复。
+
+1. 先记下产品是 App、独立 IDE 还是扩展，以及版本和最早的脱敏报错。年龄、地区或组织授权问题，先查资格，重置不能改变资格。
+2. 只有桌面 App 停在登录等待页时，优先按官方说明查看 Back 或登录帮助。找不到同名命令，不必自己实现，也不需要删除配置目录。
+
+**下一步**　当前版本官方资料没有说明该操作及影响时先停。保存工作，向官方支持核实适用版本与影响。不要让 AI 重置应用、删除资料或清理系统钥匙串。
+
+[Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 各客户端登录方式](https://antigravity.google/docs/install/) · [Antigravity 官方支持](https://antigravity.google/support/)　[回到目录](#top)

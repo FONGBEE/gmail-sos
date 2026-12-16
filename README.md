@@ -2,11 +2,13 @@
 
 ![Gmail SOS「舅妈舅舅我」—— Gmail 注册与 Google 账号排查助手](assets/gmail-sos.svg)
 
-**Gmail 注册不了？** 先看卡在哪一步。Gmail SOS 帮你分清是 +86 号码被拒、验证码收不到，还是扫码后短信发不出去。已经能用 Gmail，也可以查 Google 账号地区和 Gemini、AI Studio 的使用条件。
+**Gmail 注册不了，谷歌账号验证失败？** 先看是 +86 号码被拒、收不到验证码，还是扫码后发不出短信。Gmail 已经能收邮件，也可以继续查账号地区、Antigravity 登录、Gemini 和 AI Studio 的使用条件。
+
+**[复制通用版给 AI](docs/universal.md)**　豆包、WorkBuddy、Gemini、ChatGPT、Claude 都可以从普通对话开始。无需安装。
 
 **以前注册过？先试试找回旧账号。** [忘了邮箱地址](https://accounts.google.com/signin/usernamerecovery) · [记得邮箱，但登录不了](https://accounts.google.com/signin/recovery)
 
-**[下载互动排查工具](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)**　·　[按报错查 30 种情况](docs/guide.md)　·　[下载 AI Skill](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos.zip)
+**[下载互动排查工具](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)**　·　[按报错查 40 种情况](docs/guide.md)　·　[下载 AI Skill](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos.zip)
 
 **不知道从哪查**，下载互动版，解压后用浏览器打开 `gmail-sos.html`，跟着问题一步步选。自查在本机完成，无需安装 AI，也不会读取你的 Google 账号。打开官方链接需要联网。
 
@@ -19,11 +21,14 @@
 | 卡在哪一步 | 选最接近的情况 |
 | --- | --- |
 | 创建 Google 账号 | [注册页打不开](docs/guide.md#page-unreachable) · [下一步没反应](docs/guide.md#browser-unsupported) · [用户名已被使用](docs/guide.md#username-taken) |
-| 手机号验证 | [+86 格式](docs/guide.md#phone-format) · [号码被拒](docs/guide.md#phone-rejected) · [验证次数过多](docs/guide.md#phone-limit) · [收不到验证码](docs/guide.md#sms-missing) |
+| 手机号验证 | [+86 格式](docs/guide.md#phone-format) · [号码被拒](docs/guide.md#phone-rejected) · [验证次数过多](docs/guide.md#phone-limit) · [收不到验证码](docs/guide.md#sms-missing) · [能跳过吗](docs/guide.md#phone-optional) · [请稍后重试](docs/guide.md#retry-later) |
 | 二维码与短信 | [扫不了码](docs/guide.md#qr-scan) · [扫码后短信发不出](docs/guide.md#qr-send-failed) · [已发送，电脑仍在等](docs/guide.md#qr-pending) |
 | 地址与地区 | [付款资料国家](docs/guide.md#payments-country) · [账号关联地区](docs/guide.md#country-association) · [申请后仍未变更](docs/guide.md#country-pending) · [Play 商店](docs/guide.md#play-country) |
 | 旧账号找回 | [忘了邮箱](docs/guide.md#forgot-email) · [密码或验证问题](docs/guide.md#sign-in) · [近期误删](docs/guide.md#recently-deleted) · [恢复请求待处理](docs/guide.md#recovery-pending) · [账号被盗](docs/guide.md#account-compromised) |
 | 已有账号 | [没有 Gmail 收件箱](docs/guide.md#add-gmail) · [登录失败](docs/guide.md#sign-in) · [Gemini 不可用](docs/guide.md#gemini) · [AI Studio 提示 403](docs/guide.md#ai-studio) |
+| 账号停用或验证循环 | [反复验证身份](docs/guide.md#verification-loop) · [账号已停用](docs/guide.md#account-disabled) · [申诉审核不通过](docs/guide.md#disabled-appeal) |
+| Antigravity（反重力） | [浏览器成功但客户端还在转圈](docs/guide.md#antigravity-login) · [not eligible 或地区不支持](docs/guide.md#antigravity-eligibility) · [扫码或年龄验证](docs/guide.md#antigravity-verification) |
+| Antigravity 报错 | [invalid_grant](docs/guide.md#antigravity-grant) · [EOF](docs/guide.md#antigravity-eof) · [context deadline exceeded](docs/guide.md#antigravity-timeout) · [Reset Onboarding](docs/guide.md#antigravity-reset) |
 
 ## 还记得以前的邮箱吗？
 
@@ -63,23 +68,43 @@
 >
 > 短信发不出时　「我的手机发送验证短信时显示未送达。能帮我查一下这张卡能否向这类号码发短信？如果涉及国际短信或短码，怎么收费？」
 
-## 想用 AI 一步步查
+## 谷歌账号反复验证，算被封了吗？
 
-### 不装 Skill，直接问 ChatGPT
+先缓一缓。卡在验证这一步很折腾，也不代表你做错了什么。看看页面上最早出现的那句提示，再决定要不要继续。
 
-如果没有安装 Skill 的入口，可以复制下面这段，把第一行换成自己的情况。只写设备、步骤和去掉个人信息的提示。普通对话未必能读取本仓库，你也可以把[自查表](docs/guide.md)里对应的那一条一起贴进去。
+- **想跳过手机号验证。** [创建账号时添加联系电话](https://support.google.com/accounts/answer/27441?hl=zh-Hans)可能是可选项。若当前页面明确要求[完成验证](https://support.google.com/accounts/answer/114129?hl=zh-Hans)，只用页面给出的方式。没有能用的选项就先暂停。
+- **反复要求验证身份。** [先分清登录和修改设置](docs/guide.md#verification-loop)。若显示尝试过多，按提示暂停。仅凭失败次数没法判断 IP 被封。
+- **明确写着账号已停用。** 从[官方停用说明](https://support.google.com/accounts/answer/40695?hl=zh-Hans)查看能否申诉。已提交就先看通知，部分违规的申诉审核有次数上限。
 
-```text
-我正在用电脑注册 Gmail，用的是公用网络。扫码后手机打开短信编辑器，发送后显示「未送达」。
-请根据这一步和 Google 官方帮助排查。信息不够时，每次只问一个问题。
-先给我一个可执行的检查，说明预期看到什么、何时该停，并附官方出处。
-如果无法打开官方资料，请明确告诉我哪些还没核实。
-请勿索要个人信息、验证码或二维码，也不要替我登录或提交。
-```
+## Gmail 正常，为什么 Antigravity 登录不上？
+
+**浏览器提示成功，IDE 还在转圈。** 回到发起登录的那个窗口，确认客户端有没有显示目标账号。桌面 App 的 Back 按钮只在相应界面适用。独立 IDE、扩展或远程桌面先核对登录会话。不要把回调网址或授权码发给 AI。[查看登录排查](docs/guide.md#antigravity-login)
+
+**开了会员仍显示 not eligible 或 Detected location CN。** 对照 [Antigravity 官方 FAQ](https://antigravity.google/docs/faq/) 核实可用地区、账号类型和年龄。当前要求年满 18 岁。再用同一账号查条款版本和真实居住地是否相符。已经申请更正，先看回执。仅将付款地址改写成英文不会改变账号关联地区。
+
+**弹出二维码。** 先看要求确认登录、发送短信还是验证年龄。需要年龄验证时，由本人按页面说明选择可用方式。请勿将二维码、证件或自拍发送到聊天或讨论区。[查看具体操作](docs/guide.md#antigravity-verification)
+
+## 用豆包、WorkBuddy、Gemini、ChatGPT 或 Claude 排查
+
+**最简单的用法**　打开[通用对话版](docs/universal.md)，复制整段文字，粘贴到任一平台，再加一句自己的情况。只写设备、步骤和脱敏报错。下载的互动工具里也能点「问 AI」复制。报错已经选好，就点「复制当前排查给 AI」，连同相关步骤和依据一起带走。
+
+> 例如「我的电脑刚注册了 Google 账号。用自有 VPS，Gmail 能收信，但 Antigravity 显示 not eligible。先告诉我应该核对哪一项。」
+
+**想反复使用**　有原生技能入口时，WorkBuddy 用下表专用包，其他平台用上方的 `gmail-sos.zip` 技能包，里面有 40 条排查、来源和浏览器协助说明。别选互动工具或 GitHub 整仓源码压缩包。入口以当前客户端、套餐和管理员设置为准。
+
+| 平台 | 怎么用 |
+| --- | --- |
+| 豆包 | 直接[复制通用版](docs/universal.md)到对话。豆包的[技能规范](https://open.doubao.com/apps-plugin/docs/core-concepts/skill-guidelines)面向插件开发者，普通聊天不需要配置插件。 |
+| [WorkBuddy](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) | 下载 [WorkBuddy 专用包](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-workbuddy.zip)，在「技能 → 添加技能 → 上传技能」中选择它。包含[中英文说明和示例](https://open.workbuddy.cn/docs/skill)。 |
+| [Gemini](https://support.google.com/gemini/answer/17094296?hl=zh-Hans) | 在 Skill 页面选择上传。先解压技能包，选直接包含 `SKILL.md` 的 `gmail-sos` 文件夹，一起带入参考文件。 |
+| [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | 支持的工作区可从 Skills → Add → Upload from your computer 导入。没有入口就用通用对话版。 |
+| [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | 在 Skills 中选择上传自定义技能，选 `gmail-sos.zip` 后启用。需满足平台的工具与组织权限要求。 |
+
+普通对话只在当前上下文中使用这些说明。复制前可预览，自己决定是否发给 AI。看不到浏览器时，AI 可以给你下一步操作和判断方法。
 
 ### 让 AI 核对账号地区，提交后再复查
 
-如果你的 ChatGPT 工作区支持[安装 Skill](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)，可以在技能设置中上传下方的独立压缩包。请先确认客户端具备[浏览器协助能力](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)。没有浏览器权限时，AI 只能指导你自己查看。
+这一步需要客户端具备浏览器协助能力，并能看到你授权的指定页面。使用 ChatGPT 时可先看[浏览器说明](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)。你也可以自己查看，只告诉 AI 去掉个人信息的结果。
 
 **能用 Gmail，但 Gemini 报地区错误**
 
@@ -124,6 +149,10 @@
 
 先核对[网页版 Gemini 的支持范围](https://support.google.com/gemini/answer/13575153?hl=zh-Hans)和账号资格。付款地址、Google 账号关联地区和 Play 商店国家有各自的规则。若账号关联与真实居住情况不符，再查看[官方说明与更正步骤](docs/guide.md#country-association)。
 
+**账号地区一年只能改一次吗？**
+
+[Google 说明](https://policies.google.com/faq?hl=zh-CN)提到搬家后系统自动更新关联地区可能需要约一年。不能据此推算手动更正每年只有一次机会。请以个人表单和通知里的限制、审批结果为准。不要反复提交。
+
 **安装后会自动查看或更改我的 Google 账号吗？**
 
 安装本身不授予浏览器权限。只有在客户端支持、你明确授权并指定页面时，AI 才能协助核对设置。登录、扫码、验证、保存和提交由你本人完成。详见[浏览器协助范围](skills/gmail-sos/references/browser.md)。
@@ -134,7 +163,7 @@
 
 我是[晓峰](https://github.com/FONGBEE)，做外贸，也做 AI 工具。我把这些报错分开整理，希望你遇到问题时能找到具体的下一步，少做几次无效尝试。
 
-[看我的其他开源工具](https://github.com/FONGBEE)　·　[访问 www.dingxiaofeng.com](https://www.dingxiaofeng.com/)
+帮你找到原因了？欢迎给 [Gmail SOS 点个 Star](https://github.com/FONGBEE/gmail-sos)，下次好找。想看我继续做哪些工具，可以在 [GitHub 关注晓峰](https://github.com/FONGBEE)，或来 [www.dingxiaofeng.com](https://www.dingxiaofeng.com/) 看 AI 和外贸实战。
 
 <a href="assets/community.png"><img src="assets/community.png" alt="晓峰免费社群二维码，与 Google 验证无关" width="156"></a>
 

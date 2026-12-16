@@ -11,6 +11,8 @@
 
 遇到账号找回，按主指南区分[查找登录地址](https://accounts.google.com/signin/usernamerecovery)和[恢复账号](https://accounts.google.com/signin/recovery)。只提供入口与说明，将身份验证完全交给本人。不要读取匹配的邮箱列表、历史密码、验证码、恢复邮件或链接。若用户说「找到了」，先区分已找到地址与已能登录，恢复请求暂缓时看 Google 提示。
 
+处理 Antigravity 登录问题，只核对[对应客户端的登录说明](https://antigravity.google/docs/install/)、[支持地区和账号要求](https://antigravity.google/docs/faq/)及用户提供的脱敏症状。浏览器显示成功不代表客户端已收到结果。不要读取或转交授权码、回调地址、令牌、二维码、含凭据的日志或年龄验证材料。不对 IDE、钥匙串、工作区或安全策略执行重置。
+
 ## 浏览器里具体看什么
 
 - **打不开。** 先看原页是浏览器错误、证书警告，还是 Google 已返回具体提示。保留原页，授权范围允许时在同一浏览器另开[账号帮助](https://support.google.com/accounts/?hl=zh-Hans)作对照。只记录哪一页能加载和[错误代码](https://support.google.com/chrome/answer/95669?hl=zh-Hans)。帮助页正常不能证明注册页正常。遇到证书或隐私警告停止输入，不跳过警告。

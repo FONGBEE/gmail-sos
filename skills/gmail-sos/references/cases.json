@@ -152,6 +152,46 @@
     "hold": {
       "label": "为什么账号恢复请求会暂缓处理",
       "url": "https://support.google.com/accounts/answer/9412469?hl=zh-Hans"
+    },
+    "signin-help": {
+      "label": "两步验证常见问题",
+      "url": "https://support.google.com/accounts/answer/185834?hl=zh-Hans"
+    },
+    "sensitive": {
+      "label": "敏感操作时再次验证",
+      "url": "https://support.google.com/accounts/answer/7162782?hl=zh-Hans"
+    },
+    "ag-faq": {
+      "label": "Antigravity 账号、年龄和可用地区",
+      "url": "https://antigravity.google/docs/faq/"
+    },
+    "ag-fix": {
+      "label": "Antigravity App 登录排查",
+      "url": "https://antigravity.google/docs/troubleshooting/"
+    },
+    "ag-signin": {
+      "label": "Antigravity 各客户端登录方式",
+      "url": "https://antigravity.google/docs/install/"
+    },
+    "ag-help": {
+      "label": "Antigravity 官方支持",
+      "url": "https://antigravity.google/support/"
+    },
+    "verify-age": {
+      "label": "Google 年龄验证方式",
+      "url": "https://support.google.com/accounts/answer/10071085?hl=zh-Hans"
+    },
+    "oauth-errors": {
+      "label": "Google 授权错误说明",
+      "url": "https://developers.google.com/identity/openid-connect/reference"
+    },
+    "io-eof": {
+      "label": "Go 文档中的 EOF 含义",
+      "url": "https://pkg.go.dev/io#EOF"
+    },
+    "context-time": {
+      "label": "Go 文档中的超时含义",
+      "url": "https://pkg.go.dev/context#DeadlineExceeded"
     }
   },
   "groups": [
@@ -169,7 +209,15 @@
             "Use your existing email",
             "手机怎么注册谷歌邮箱",
             "一直进旧账号",
-            "注册入口"
+            "注册入口",
+            "Gmail注册不了",
+            "谷歌账号注册失败",
+            "国内怎么注册Gmail",
+            "2026谷歌账号注册教程",
+            "Google账号注册失败",
+            "注册不了谷歌账号",
+            "Gmail注册失败",
+            "谷歌邮箱怎么注册"
           ],
           "summary": "需要新邮箱收发邮件就选 Gmail，只想用 Google 服务也可以用现有邮箱注册。",
           "steps": [
@@ -206,7 +254,11 @@
             "网络错误",
             "证书错误",
             "ERR_INTERNET_DISCONNECTED",
-            "ERR_CERT_AUTHORITY_INVALID"
+            "ERR_CERT_AUTHORITY_INVALID",
+            "谷歌注册一直转圈",
+            "Gmail注册打不开",
+            "VPS连不上谷歌",
+            "Google注册页转圈"
           ],
           "summary": "网页尚未正常加载，单凭转圈或连接失败无法判断号码是否被拒。",
           "steps": [
@@ -343,7 +395,7 @@
     {
       "id": "phone",
       "title": "手机号验证",
-      "hint": "号码被拒、次数限制或收不到验证码",
+      "hint": "可否跳过、号码被拒、次数限制或收不到验证码",
       "cases": [
         {
           "id": "phone-rejected",
@@ -353,7 +405,14 @@
             "This phone number can’t be used for verification",
             "手机号不能用于验证",
             "+86 无法验证",
-            "此电话号码无法进行验证"
+            "此电话号码无法进行验证",
+            "+86手机号验证失败",
+            "手机号验证失败",
+            "电话号码被拒",
+            "换个号也不行",
+            "号码被拒",
+            "手机验证不通过",
+            "+86手机号验证不了"
           ],
           "summary": "Google 对每个号码能创建的账号数设有限制，无法仅凭这句提示查出具体原因。",
           "steps": [
@@ -398,7 +457,13 @@
             "+86 收不到短信",
             "收不到谷歌短信",
             "验证码收不到",
-            "没收到验证码"
+            "没收到验证码",
+            "Gmail收不到验证码",
+            "短信验证码不来",
+            "收不到短信验证码",
+            "语音验证码",
+            "谷歌收不到验证码",
+            "手机收不到谷歌验证码"
           ],
           "summary": "先看页面是否要求输入收到的数字码。短信有时会延迟几分钟。",
           "steps": [
@@ -449,19 +514,51 @@
             "Too many failed attempts",
             "操作太频繁",
             "请求过多",
-            "稍后再试"
+            "稍后再试",
+            "IP被封",
+            "封了IP",
+            "封IP",
+            "短时间重复失败",
+            "重复尝试"
           ],
           "summary": "一般性的重试提示没有指明某个手机号的验证次数已耗尽。",
           "steps": [
-            "暂停发送和刷新。页面若标出可重试的时间，按页面安排。",
-            "稍后从官方入口继续，先看是否已进入账号，避免重复创建。如果出现更具体的提示，按新提示处理。"
+            "先停下，别反复发送或刷新。页面若标出可重试的时间，按页面安排。",
+            "若提示里特指「此电话号码」，请改查号码限制。若写的是账号停用，按停用通知处理。"
           ],
-          "stop": "仍只有同一句提示时先停止尝试。只记录出现在哪一步和去掉个人信息的报错文字。",
+          "stop": "稍后继续时，先看是否已经进入账号。没有明确时间就别反复刷新测试，单凭这条提示也无法判断 IP 被封。",
           "sources": [
             "phone",
             "signup"
           ],
           "note": "这是按当前提示采取的保守做法。没有找到适用于所有注册失败的统一冷却时间。"
+        },
+        {
+          "id": "phone-optional",
+          "title": "注册 Gmail 能跳过手机号验证吗？",
+          "aliases": [
+            "跳过手机号验证注册Gmail",
+            "免手机验证",
+            "不用手机号注册谷歌账号",
+            "注册谷歌账号必须手机号吗",
+            "没有跳过按钮",
+            "跳过手机验证",
+            "注册免验证",
+            "Skip phone verification",
+            "Verify you are not a robot"
+          ],
+          "summary": "先看页面是在邀请添加联系电话，还是明确要求完成验证。这两步容易看混。",
+          "steps": [
+            "若标了「可选」或给出「跳过」「暂不」，按页面选择即可。以后可在账号设置里补充恢复方式。",
+            "若提示必须验证才能继续，只选本次页面提供且你能使用的方法。换用现有邮箱创建 Google 账号也可能需要验证。",
+            "没有可用选项时先暂停。曾经注册过的人可以先找回原账号，无需反复开新号。"
+          ],
+          "stop": "没看到跳过按钮就不要反复刷新。别请人代扫或代收验证码，也没有保证免验证的设备或网络。",
+          "sources": [
+            "signup",
+            "phone",
+            "recover"
+          ]
         }
       ]
     },
@@ -479,7 +576,11 @@
             "二维码扫不了",
             "扫码验证",
             "相机没反应",
-            "只有一部手机"
+            "只有一部手机",
+            "扫码过不去",
+            "扫码过不掉",
+            "二维码验证失败",
+            "扫不了码"
           ],
           "summary": "先确认二维码来自你本人刚发起的 Google 流程，再看手机要做什么。",
           "steps": [
@@ -505,7 +606,9 @@
             "反向短信",
             "上行短信",
             "国际短信发送失败",
-            "未送达"
+            "未送达",
+            "扫码后短信发送失败",
+            "主动发短信失败"
           ],
           "summary": "如果手机打开了短信编辑器，先确认本机能否向页面指定的目标发送短信。",
           "steps": [
@@ -653,7 +756,12 @@
             "谷歌账号地区",
             "账号地区",
             "国家和地区",
-            "我的账号在中国"
+            "我的账号在中国",
+            "谷歌账号改地区",
+            "Google账号改地区",
+            "country association form",
+            "账号国家不对",
+            "Google账号改国家"
           ],
           "summary": "登录后查看的条款版本反映当前账号关联地区，退出时显示的是访问地对应的版本。",
           "steps": [
@@ -679,7 +787,15 @@
             "申请已提交",
             "更正被拒",
             "半小时没变",
-            "收到批准邮件"
+            "收到批准邮件",
+            "国家/地区关联申请审核不过",
+            "国家/地区关联申请",
+            "改区被拒",
+            "一年只能改一次",
+            "改区审核不通过",
+            "改区失败",
+            "地区更正申请未获批准",
+            "审核不通过"
           ],
           "summary": "提交申请、收到处理结果和条款页显示更新是三个可以分别核对的状态。",
           "steps": [
@@ -690,10 +806,9 @@
           "stop": "不要重复提交相同请求或反复创建支付资料。没有确认记录时，先核对原申请入口和账号，不能据此认定已通过。",
           "sources": [
             "country",
-            "terms",
-            "request"
+            "terms"
           ],
-          "note": "Google 提到迁居后系统自动更新可能需要约一年。这个说明不代表申请审核时间，也没有公开保证半小时内生效。"
+          "note": "Google 提到迁居后系统自动更新可能需要约一年。这句话说的是自动更新。申请能否重提、何时重提，按你收到的通知和表单提示判断，不能据此推算一年只能申请一次或一小时内会获批。"
         },
         {
           "id": "play-country",
@@ -911,12 +1026,19 @@
             "Start appeal",
             "账号被封",
             "账号已停用",
-            "发起申诉"
+            "发起申诉",
+            "谷歌账号被停用",
+            "刚注册就被封",
+            "注册成功第二天被封",
+            "账号停用",
+            "谷歌账号已停用",
+            "Google账号被停用"
           ],
           "summary": "先看限制的是整个 Google 账号，还是只有某一项服务。",
           "steps": [
             "由账号所有者在浏览器中登录目标 Google 账号，查看具体停用说明。",
-            "如果整个账号已停用且能看到「发起申诉」，按提示提供真实情况。若只有一个产品受限，使用该产品的帮助或申诉入口。"
+            "如果整个账号已停用且能看到「发起申诉」，按提示提供真实情况。若只有一个产品受限，使用该产品的帮助或申诉入口。",
+            "申诉待处理时保留通知。若申诉被拒，先读可否再申诉和还缺什么。仅在入口允许、能补充真实新信息时再由本人处理。"
           ],
           "stop": "提交后按通知处理。部分违规类型有申诉审核次数上限，不要反复提交相同内容。",
           "sources": [
@@ -966,6 +1088,272 @@
           "sources": [
             "regions",
             "studio"
+          ]
+        },
+        {
+          "id": "verification-loop",
+          "title": "一直提示「请验证您的身份」，验证完又回到原页",
+          "aliases": [
+            "身份验证死循环",
+            "登录验证循环",
+            "请验证您的身份",
+            "反复要求验证",
+            "一直要验证身份",
+            "Verify it’s you",
+            "Verify your identity",
+            "Couldn’t verify it’s you",
+            "两步验证过不去",
+            "登录反复验证",
+            "验证身份过不去"
+          ],
+          "summary": "先判断是登录不进去，还是已经登录、改设置时再次被要求验证。单看这句话无法判定账号已停用。",
+          "steps": [
+            "还有设备登录着就保留它。确认是你发起的操作，陌生确认请求一律拒绝。",
+            "卡在登录时，用常用设备和浏览器，看「尝试其他方式」里有没有自己已设置的方式。没有可用方式，再由本人走账号恢复。",
+            "若能进入 Gmail，只有改密码、付款或其他敏感操作受阻，按那项操作的安全提示和期限处理。只有某个应用失败，转查那个应用。"
+          ],
+          "stop": "停在重复出现的第一条提示，记下不含个人信息的原文和所在步骤。只有明确写着整个账号已停用才走停用申诉。",
+          "sources": [
+            "signin-help",
+            "sensitive",
+            "recovery",
+            "secure"
+          ]
+        },
+        {
+          "id": "disabled-appeal",
+          "title": "账号停用申诉审核中，或提示申诉未获批准",
+          "aliases": [
+            "申诉不通过",
+            "审核不通过",
+            "停用申诉失败",
+            "账号申诉被拒",
+            "停用审核中",
+            "Appeal denied",
+            "Appeal not approved",
+            "申诉次数上限",
+            "谷歌封号申诉"
+          ],
+          "summary": "先看通知写的是整个 Google 账号、某一项产品，还是地区更正申请。只有第一种适用这里。",
+          "steps": [
+            "由本人从浏览器进入 Google 账号，按停用说明查看申诉状态。若还在审核，保存确认信息，按通知等待。",
+            "未获批准时先查看是否仍有申诉入口。部分违规最多只审核两次，具体以 Google 对这次申诉的提示为准。",
+            "入口允许且有新信息时，说明实际时间、做过什么、看见什么，以及可核实的补充事实。不要编造原因，不要把通知原文、证件或登录资料贴给 AI。"
+          ],
+          "stop": "若已达审核上限，停止重复提交。如页面允许下载部分数据，按官方说明由本人处理。单位或学校管理的账号请联系管理员。",
+          "sources": [
+            "disabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antigravity",
+      "title": "Antigravity 登录与验证",
+      "hint": "反重力登录转圈、地区资格、年龄验证或报错代码",
+      "cases": [
+        {
+          "id": "antigravity-login",
+          "title": "Antigravity 登录转圈，浏览器成功但客户端没反应",
+          "aliases": [
+            "反重力无法登录",
+            "Antigravity登录不上",
+            "浏览器登录成功但IDE没反应",
+            "浏览器授权成功",
+            "Antigravity无法登录",
+            "反重力登录不上",
+            "Antigravity登录转圈",
+            "登录后不跳转",
+            "Sign-in doesn’t finish",
+            "Sign in with Google",
+            "Waiting for authentication",
+            "IDE登录失败",
+            "反重力",
+            "Antigravity登录失败"
+          ],
+          "summary": "先看哪一端停住了。浏览器显示授权完成，还要回到最初发起登录的客户端看账号是否出现。",
+          "steps": [
+            "分清桌面 App、独立 IDE、编辑器扩展或命令行。先保存工作，核对当前版本和所选账号。企业账号还要确认客户端和组织授权。",
+            "桌面 App 没打开浏览器时，若有 Copy sign-in link，只粘贴到自己可信的浏览器。不要把链接、回调地址或授权码发到聊天。",
+            "若浏览器已成功，回到原窗口。桌面 App 仍在等且提供 Back 时，确认无频率限制后可退回并重新发起一次。独立 IDE 或扩展按自己的登录面板操作，尤其注意远程桌面和本机是否为同一会话。"
+          ],
+          "stop": "以客户端显示目标账号且能继续为准。仍无变化就停下，记录客户端类型、版本、系统和脱敏提示，使用应用内登录帮助或官方支持。",
+          "sources": [
+            "ag-fix",
+            "ag-signin",
+            "ag-help"
+          ]
+        },
+        {
+          "id": "antigravity-eligibility",
+          "title": "Antigravity 提示 not eligible、地区不支持或 Detected location CN",
+          "aliases": [
+            "Antigravity账号不符合条件",
+            "Antigravity地区不支持",
+            "反重力地区不支持",
+            "开了会员也登不上",
+            "开了会员还是不能用",
+            "Detected location: CN",
+            "not eligible",
+            "is not eligible",
+            "account isn’t eligible",
+            "country not supported",
+            "not available in your country",
+            "反重力不符合条件",
+            "Antigravity地区误判",
+            "Antigravity账号不符合资格",
+            "反重力",
+            "Antigravity登录失败"
+          ],
+          "summary": "先核对正在登录的账号和产品资格。已经付费，仍要满足该客户端的账号类型、年龄与地区要求。",
+          "steps": [
+            "个人账号对照 Antigravity 官方可用地区，确认实际使用地、年龄资格和同一账号条款页的「国家/地区版本」。应用显示的检测位置与条款版本要分开记录。",
+            "单位或学校账号请管理员确认支持的客户端、组织许可和服务开关。不要为排查重复订购会员。",
+            "若条款关联与实际居住地确实不符，先核对有没有提交过更正，再按官方流程如实申请。仅付款地址是中文或 VPS 在别处，不构成申请依据。"
+          ],
+          "stop": "若所在地区暂不支持，就停在资格这一步。若均符合但应用仍报错，保留脱敏的检测结果和时间向官方反馈。申请获批后仍要复测原服务。",
+          "sources": [
+            "ag-faq",
+            "terms",
+            "country",
+            "ag-help"
+          ]
+        },
+        {
+          "id": "antigravity-verification",
+          "title": "Antigravity 扫码、年龄或自拍视频验证过不去",
+          "aliases": [
+            "Antigravity扫码验证",
+            "反重力扫码验证",
+            "Antigravity年龄验证",
+            "年龄验证不通过",
+            "18+验证",
+            "视频自拍验证",
+            "age unverified",
+            "QR code验证",
+            "Verify your age",
+            "Antigravity验证失败",
+            "Antigravity验证循环",
+            "Antigravity verification required",
+            "反重力",
+            "Antigravity登录失败"
+          ],
+          "summary": "先看页面要求确认登录、验证年龄，还是发送短信。二维码本身不能说明是哪一种验证。",
+          "steps": [
+            "只处理自己刚在官方客户端发起的请求。若是登录确认，先核对登录账号、设备和请求，再由本人按手机提示操作。若进入短信编辑器，先确认来源与资费。",
+            "若明确提示年龄，Antigravity 当前要求年满 18 岁。符合条件的用户从官方 FAQ 的年龄验证入口进入，仅选页面列出的本人可用方式。不符合年龄要求就停止。",
+            "自拍、视频、证件和银行卡只在本人核实过的官方验证流程中处理。没有可接受的选项，可退出查看帮助，别把这些材料、二维码或验证码发给别人。"
+          ],
+          "stop": "Google 显示验证完成后回到原客户端看结果。仍循环时只记录卡住的环节和脱敏提示，联系官方支持，不反复上传身份材料。",
+          "sources": [
+            "ag-faq",
+            "verify-age",
+            "qr",
+            "ag-help"
+          ]
+        },
+        {
+          "id": "antigravity-grant",
+          "title": "Antigravity 登录显示 invalid_grant",
+          "aliases": [
+            "invalid_grant",
+            "invalid grant",
+            "授权码失效",
+            "反重力invalid_grant",
+            "Antigravity invalid_grant",
+            "invalid_grant: Bad Request",
+            "授权已过期",
+            "token has been expired or revoked",
+            "Antigravity报错代码",
+            "反重力报错代码"
+          ],
+          "summary": "这类 Google 授权错误可能涉及授权码或令牌失效、撤销或请求不匹配。仅凭错误名无法认定账号被封。",
+          "steps": [
+            "确认错误发生在首次登录、浏览器返回时，还是原先已登录的客户端再次使用时。不要复制完整错误链接、令牌或日志。",
+            "结束过期的登录流程。没有重试限制时，从原客户端用正确账号发起一次新的官方登录，只完成刚刚发起的那一次，别重复使用旧标签页的链接。"
+          ],
+          "stop": "仍显示同一错误就停下。向官方支持说明客户端版本、发生阶段和错误名。组织账号一并向管理员核对权限，勿手改授权参数或清空凭据。",
+          "sources": [
+            "oauth-errors",
+            "ag-fix",
+            "ag-help"
+          ]
+        },
+        {
+          "id": "antigravity-eof",
+          "title": "Antigravity 登录或连接出现 EOF / unexpected EOF",
+          "aliases": [
+            "EOF",
+            "unexpected EOF",
+            "反重力EOF",
+            "Antigravity EOF",
+            "connection closed",
+            "读到文件结尾",
+            "Antigravity报错代码",
+            "反重力报错代码"
+          ],
+          "summary": "EOF 表示读到输入结尾。若出现 unexpected EOF，表示读取比预期更早结束。先看它发生在哪一步，单个词无法定位网络、服务器或文件问题。",
+          "steps": [
+            "只记出错动作和紧邻的脱敏文字。若在读取本地文件时报错，先确认文件或下载是否完整，保留原件。若发生在登录或网络请求时，再查连接。",
+            "连接类问题先看同一台机器的浏览器能否加载官方帮助。公司网络请管理员核对客户端连接。远程桌面要在远端检查，避免拿手机结果替代。"
+          ],
+          "stop": "浏览器能打开帮助页只说明该页可达。持续中断时把客户端版本、出错步骤、时间和错误词交给官方支持，勿发送原始日志、项目内容或凭据。",
+          "sources": [
+            "io-eof",
+            "ag-fix",
+            "ag-help"
+          ]
+        },
+        {
+          "id": "antigravity-timeout",
+          "title": "Antigravity 显示 context deadline exceeded 或登录超时",
+          "aliases": [
+            "context deadline exceeded",
+            "反重力超时",
+            "Antigravity登录超时",
+            "deadline exceeded",
+            "sign-in times out",
+            "Antigravity timeout",
+            "unexpected issue setting up your account",
+            "Antigravity报错代码",
+            "反重力报错代码"
+          ],
+          "summary": "这表示操作超过了等待期限。浏览器完成授权后，客户端与服务之间的请求仍可能超时。",
+          "steps": [
+            "先分清浏览器还没打开、网页卡住，还是已经显示成功但 App 在等待。记下错误发生的时间和位置。",
+            "保存工作，核对当前版本。公司网络或自有 VPS 上，由管理员或本人按官方网络说明核对应用实际使用的连接，浏览器和客户端的设置可能不同。",
+            "结束正在进行的验证后，如有条件，用同一设备、同一浏览器、同一个公开帮助页在可信网络作一次对照，无需再次登录。"
+          ],
+          "stop": "不要反复授权、关闭安全防护或猜测 IP 被封。连续超时请将产品版本、脱敏错误和对照结果交给管理员或官方支持。",
+          "sources": [
+            "context-time",
+            "ag-fix",
+            "ag-help"
+          ]
+        },
+        {
+          "id": "antigravity-reset",
+          "title": "看到 Reset Onboarding，要不要重置登录引导？",
+          "aliases": [
+            "Reset Onboarding",
+            "Antigravity: Reset Onboarding",
+            "反重力重置",
+            "重置引导",
+            "重置登录流程",
+            "重置初始化",
+            "Antigravity报错代码",
+            "反重力报错代码"
+          ],
+          "summary": "Reset Onboarding 是某些界面或教程提到的操作名。先确认原始错误，不能把它当作所有版本的通用修复。",
+          "steps": [
+            "先记下产品是 App、独立 IDE 还是扩展，以及版本和最早的脱敏报错。年龄、地区或组织授权问题，先查资格，重置不能改变资格。",
+            "只有桌面 App 停在登录等待页时，优先按官方说明查看 Back 或登录帮助。找不到同名命令，不必自己实现，也不需要删除配置目录。"
+          ],
+          "stop": "当前版本官方资料没有说明该操作及影响时先停。保存工作，向官方支持核实适用版本与影响。不要让 AI 重置应用、删除资料或清理系统钥匙串。",
+          "sources": [
+            "ag-fix",
+            "ag-signin",
+            "ag-help"
           ]
         }
       ]
