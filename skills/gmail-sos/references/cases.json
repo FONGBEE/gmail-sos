@@ -1,0 +1,974 @@
+{
+  "checked": "2026-12-16",
+  "sources": {
+    "signup": {
+      "label": "创建 Google 账号",
+      "url": "https://support.google.com/accounts/answer/27441?hl=zh-Hans"
+    },
+    "gmail": {
+      "label": "注册 Gmail 的步骤",
+      "url": "https://support.google.com/mail/answer/56256?hl=zh-Hans"
+    },
+    "email": {
+      "label": "验证现有电子邮箱",
+      "url": "https://support.google.com/accounts/answer/63950?hl=zh-Hans"
+    },
+    "username": {
+      "label": "Gmail 用户名格式",
+      "url": "https://support.google.com/mail/answer/9211434?hl=zh-Hans"
+    },
+    "dots": {
+      "label": "Gmail 地址中的点",
+      "url": "https://support.google.com/mail/answer/7436150?hl=zh-Hans"
+    },
+    "age": {
+      "label": "Google 账号年龄要求",
+      "url": "https://support.google.com/accounts/answer/1350409?hl=zh-Hans"
+    },
+    "browser": {
+      "label": "Google 支持的浏览器",
+      "url": "https://support.google.com/accounts/answer/7675428?hl=zh-Hans"
+    },
+    "connection": {
+      "label": "Chrome 网页错误代码",
+      "url": "https://support.google.com/chrome/answer/95669?hl=zh-Hans"
+    },
+    "privacy": {
+      "label": "Google 隐私权政策",
+      "url": "https://policies.google.com/privacy?hl=zh-CN"
+    },
+    "phone": {
+      "label": "电话验证与两类号码限制",
+      "url": "https://support.google.com/accounts/answer/114129?hl=zh-Hans"
+    },
+    "sms": {
+      "label": "Google 何时发送短信",
+      "url": "https://support.google.com/accounts/answer/3367674?hl=zh-Hans"
+    },
+    "messages": {
+      "label": "Google 信息收发排查",
+      "url": "https://support.google.com/messages/answer/9077245?hl=zh-Hans"
+    },
+    "qr": {
+      "label": "登录时扫码帮助",
+      "url": "https://support.google.com/accounts/answer/9283368?hl=zh-Hans"
+    },
+    "two-step": {
+      "label": "两步验证中的扫码与电话",
+      "url": "https://support.google.com/accounts/answer/185839?hl=zh-Hans"
+    },
+    "phishing": {
+      "label": "识别钓鱼请求",
+      "url": "https://support.google.com/mail/answer/8253?hl=zh-Hans"
+    },
+    "secure": {
+      "label": "保护可能被盗用的账号",
+      "url": "https://support.google.com/accounts/answer/6294825?hl=zh-Hans"
+    },
+    "address": {
+      "label": "区分住址与法定地址",
+      "url": "https://support.google.com/accounts/answer/13380972?hl=zh-Hans"
+    },
+    "pay": {
+      "label": "法定地址、国家与银行卡账单地址",
+      "url": "https://support.google.com/googlepay/answer/7644076?hl=zh-Hans#changecountry"
+    },
+    "profiles": {
+      "label": "管理个人支付资料",
+      "url": "https://support.google.com/googlepay/answer/7644003?hl=zh-Hans"
+    },
+    "terms": {
+      "label": "Google 条款与国家/地区版本",
+      "url": "https://policies.google.com/terms?hl=zh-CN"
+    },
+    "country": {
+      "label": "账号关联地区的判定与更正",
+      "url": "https://policies.google.com/faq?hl=zh-CN"
+    },
+    "request": {
+      "label": "申请更正关联地区（需登录）",
+      "url": "https://policies.google.com/country-association-form"
+    },
+    "play": {
+      "label": "Google Play 国家或地区",
+      "url": "https://support.google.com/googleplay/answer/7431675?hl=zh-Hans"
+    },
+    "add": {
+      "label": "给现有账号添加 Gmail",
+      "url": "https://support.google.com/accounts/answer/76194?hl=zh-Hans"
+    },
+    "recover": {
+      "label": "找回 Google 账号或 Gmail",
+      "url": "https://support.google.com/accounts/answer/7682439?hl=zh-Hans"
+    },
+    "disabled": {
+      "label": "账号停用与申诉",
+      "url": "https://support.google.com/accounts/answer/40695?hl=zh-Hans"
+    },
+    "gemini-web": {
+      "label": "Gemini 网页版支持地区",
+      "url": "https://support.google.com/gemini/answer/13575153?hl=zh-Hans"
+    },
+    "gemini-mobile": {
+      "label": "Gemini 移动应用支持范围",
+      "url": "https://support.google.com/gemini/answer/14579026?hl=zh-Hans"
+    },
+    "regions": {
+      "label": "AI Studio 与 Gemini API 支持地区",
+      "url": "https://aistudio.google.com/docs/available-regions?hl=en"
+    },
+    "studio": {
+      "label": "AI Studio 访问与报错排查",
+      "url": "https://aistudio.google.com/docs/troubleshoot-ai-studio"
+    },
+    "settings": {
+      "label": "支付中心设置（需登录）",
+      "url": "https://payments.google.com/payments/home#settings"
+    },
+    "iphone": {
+      "label": "iPhone 短信与双卡检查（Apple）",
+      "url": "https://support.apple.com/zh-cn/118433"
+    },
+    "carrier": {
+      "label": "北京移动的短信应急防护说明（示例）",
+      "url": "https://service.bj.10086.cn/bjyd/web/service/yjfhpc/index.html"
+    },
+    "find-email": {
+      "label": "忘记邮箱？找回登录地址",
+      "url": "https://accounts.google.com/signin/usernamerecovery"
+    },
+    "recovery": {
+      "label": "打开 Google 账号恢复页",
+      "url": "https://accounts.google.com/signin/recovery"
+    },
+    "recovery-tips": {
+      "label": "提高找回账号机会的官方建议",
+      "url": "https://support.google.com/accounts/answer/7299973?hl=zh-Hans"
+    },
+    "recent-delete": {
+      "label": "恢复最近删除的 Google 账号",
+      "url": "https://support.google.com/accounts/answer/6236295?hl=zh-Hans"
+    },
+    "hold": {
+      "label": "为什么账号恢复请求会暂缓处理",
+      "url": "https://support.google.com/accounts/answer/9412469?hl=zh-Hans"
+    }
+  },
+  "groups": [
+    {
+      "id": "start",
+      "title": "注册与页面",
+      "hint": "入口、网络、用户名、年龄或邮件",
+      "cases": [
+        {
+          "id": "signup-entry",
+          "title": "找不到「创建账号」，或不知道要不要新建 Gmail",
+          "aliases": [
+            "Create account",
+            "For my personal use",
+            "Use your existing email",
+            "手机怎么注册谷歌邮箱",
+            "一直进旧账号",
+            "注册入口"
+          ],
+          "summary": "需要新邮箱收发邮件就选 Gmail，只想用 Google 服务也可以用现有邮箱注册。",
+          "steps": [
+            "以前注册过吗？忘了邮箱先找回登录地址，记得邮箱但进不去就走账号恢复。若旧设备仍有登录状态，先保留它。确实需要新账号时再从官方入口创建。",
+            "选「创建账号」，根据实际用途选择个人、孩子或工作。想要 @gmail.com 就选一个建议地址或自行创建。",
+            "只需要 Google 账号时，可在页面提供时选「使用现有邮箱」，再去原邮箱验证。这个选项不会自动创建 Gmail 收件箱。"
+          ],
+          "stop": "如果已有可用的 Google 账号，先登录确认是否已有 Gmail。页面要求电话验证时，按具体提示继续。",
+          "sources": [
+            "signup",
+            "gmail",
+            "phone",
+            "find-email",
+            "recovery"
+          ],
+          "note": "电脑、Android 和 iPhone 都有官方说明，未见 Google 公布哪一种更容易通过验证。"
+        },
+        {
+          "id": "page-unreachable",
+          "title": "注册页打不开、连接超时或一直转圈",
+          "aliases": [
+            "This site can’t be reached",
+            "ERR_CONNECTION_TIMED_OUT",
+            "ERR_NAME_NOT_RESOLVED",
+            "ERR_CONNECTION_RESET",
+            "ERR_NETWORK_CHANGED",
+            "访问不了谷歌",
+            "网络不通",
+            "VPS",
+            "IP 不干净",
+            "公用节点",
+            "自有 VPS",
+            "共享 VPS",
+            "网络错误",
+            "证书错误",
+            "ERR_INTERNET_DISCONNECTED",
+            "ERR_CERT_AUTHORITY_INVALID"
+          ],
+          "summary": "网页尚未正常加载，单凭转圈或连接失败无法判断号码是否被拒。",
+          "steps": [
+            "在常用浏览器里分别打开一个平时能访问的网页和 accounts.google.com，看是否都打不开。",
+            "如果都打不开，检查设备联网状态和是否需要先完成网络登录。如果仅 Google 页面失败，记下浏览器错误代码，按 Chrome 错误说明核对。",
+            "ERR_NAME_NOT_RESOLVED 先核对网址和域名解析。ERR_CONNECTION_TIMED_OUT 表示连接超时。ERR_NETWORK_CHANGED 表示连接发生变化。以上提示都不能单独证明账号被限制。",
+            "若网络由公司或学校管理，请管理员确认是否允许访问。连接中断时，等网络恢复稳定再继续。",
+            "不建议在来源不清的公用节点处理私人账号。使用自有 VPS 时先分清浏览器在本机还是远程桌面。需要对照时，在验证流程之外只比较同一设备、同一浏览器下的同一公开帮助页。"
+          ],
+          "stop": "遇到证书或隐私警告，先停止输入个人信息。只有页面正常加载后，才按页面里的注册提示排查。",
+          "sources": [
+            "connection",
+            "privacy",
+            "signup"
+          ],
+          "note": "Google 说明会分析 IP 和 Cookie 防范滥用，未公开可用于判断个人注册结果的 IP 分数。第三方评分无法证明失败原因。"
+        },
+        {
+          "id": "browser-unsupported",
+          "title": "浏览器不受支持，或点「下一步」没反应",
+          "aliases": [
+            "This browser or app may not be secure",
+            "Couldn’t sign you in",
+            "JavaScript",
+            "内置浏览器",
+            "插件冲突",
+            "下一步点不了"
+          ],
+          "summary": "能打开表单但无法操作时，先检查浏览器兼容性和字段提示。",
+          "steps": [
+            "看看输入框下方有无红字或遗漏的必填项。若从聊天软件内打开，请在最新版 Chrome、Safari、Firefox 或 Edge 中重新打开官方注册入口。",
+            "确认浏览器允许 Google 页面运行 JavaScript。有权限时，可暂时停用影响该页面的扩展，重新加载一次，再恢复原设置。"
+          ],
+          "stop": "受管理设备不允许修改时联系管理员。若已出现明确的号码、年龄或用户名报错，按那条报错处理。",
+          "sources": [
+            "browser",
+            "signup"
+          ],
+          "note": "Google 的浏览器说明针对登录兼容性，不能据此判断注册风控原因或保证注册成功。"
+        },
+        {
+          "id": "username-invalid",
+          "title": "提示「不允许使用此用户名」或格式有误",
+          "aliases": [
+            "Username not allowed",
+            "用户名不合法",
+            "用户名太短",
+            "下划线",
+            "特殊字符"
+          ],
+          "summary": "个人 Gmail 用户名有长度和字符限制。",
+          "steps": [
+            "检查 @gmail.com 前面的部分，使用 6 至 30 个字符，只用英文字母 a–z、数字 0–9 和英文句点。",
+            "去掉空格、下划线、连字符、加号和连续的点，开头和结尾也不要放点。试用页面建议的地址。"
+          ],
+          "stop": "如果提示改为「已被使用」，换一个有明显差异的名字。",
+          "sources": [
+            "username",
+            "gmail"
+          ]
+        },
+        {
+          "id": "username-taken",
+          "title": "用户名已被使用，加点后仍不能注册",
+          "aliases": [
+            "That username is taken",
+            "Username already taken",
+            "邮箱被占用",
+            "用户名不可用",
+            "以前删过",
+            "加点没用"
+          ],
+          "summary": "已使用、与现有名称过于接近、曾被删除或由 Google 保留的名字都可能不可用。",
+          "steps": [
+            "个人 @gmail.com 地址中加减句点仍指向同一邮箱。改用明显不同的单词或数字组合，也可选 Google 推荐的地址。",
+            "如果提示已使用的是你自己的第三方邮箱，先试着用它登录 Google。忘记凭据时走账号恢复。"
+          ],
+          "stop": "不要尝试接管别人的用户名。确认是自己的旧账号后，停止新注册，转到找回流程。",
+          "sources": [
+            "gmail",
+            "dots",
+            "signup",
+            "recover",
+            "find-email",
+            "recovery"
+          ]
+        },
+        {
+          "id": "email-missing",
+          "title": "用了现有邮箱，却没收到验证邮件",
+          "aliases": [
+            "Verify your email address",
+            "Verification email",
+            "电子邮箱验证码",
+            "收不到邮件",
+            "非 Gmail 邮箱"
+          ],
+          "summary": "使用第三方邮箱注册时，验证码会寄到你填写的原邮箱。",
+          "steps": [
+            "在注册页自行核对邮箱拼写，打开对应邮箱，检查收件箱、垃圾邮件和群发邮件文件夹。",
+            "按 Google 帮助将 account-verification-noreply@google.com 加入通讯簿。若页面显示「需要进行账号验证」，从原流程请求新邮件。",
+            "仅在自己打开的 Google 验证页面输入邮件中的验证码。"
+          ],
+          "stop": "若邮箱拼写有误，先更正。若单位邮箱拦截来信，请邮件管理员排查，别把验证码发给他人。",
+          "sources": [
+            "email",
+            "signup"
+          ]
+        },
+        {
+          "id": "age-requirement",
+          "title": "填完生日提示年龄不符，或要求家长协助",
+          "aliases": [
+            "Age requirements",
+            "Not old enough",
+            "Family Link",
+            "未成年",
+            "年龄限制",
+            "生日不符合要求"
+          ],
+          "summary": "独立管理 Google 账号的最低年龄按国家或地区而异。",
+          "steps": [
+            "自行核对年月日顺序和真实出生日期，再查看适用地区的最低年龄要求。",
+            "未达到独立管理年龄时，由家长按官方 Family Link 说明处理。学校或单位发放的账号请联系管理员。"
+          ],
+          "stop": "不要改填虚假生日。若已有账号被要求验证年龄，只在 Google 官方流程中处理。",
+          "sources": [
+            "age",
+            "signup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "title": "手机号验证",
+      "hint": "号码被拒、次数限制或收不到验证码",
+      "cases": [
+        {
+          "id": "phone-rejected",
+          "title": "此电话号码无法用于进行验证",
+          "aliases": [
+            "This phone number cannot be used for verification",
+            "This phone number can’t be used for verification",
+            "手机号不能用于验证",
+            "+86 无法验证",
+            "此电话号码无法进行验证"
+          ],
+          "summary": "Google 对每个号码能创建的账号数设有限制，无法仅凭这句提示查出具体原因。",
+          "steps": [
+            "先在页面上核对号码所属国家或地区，确认没有多填一次区号或输错数字。",
+            "号码无误且仍显示这句话时，Google 建议使用其他号码。可用你有权使用、能正常收信或接听的另一号码，也可选其他运营商。"
+          ],
+          "stop": "没有合适的号码或页面提供的其他验证方式时，先停在这里。不要买号、租号或找人代收验证码。",
+          "sources": [
+            "phone"
+          ],
+          "note": "未见 Google 公布 +86 号码的整体通过率，这条报错也无法证明当前 IP 存在问题。"
+        },
+        {
+          "id": "phone-limit",
+          "title": "此电话号码用于验证的次数过多",
+          "aliases": [
+            "This phone number has been used too many times for verification",
+            "此电话号码已多次用于验证",
+            "手机号次数用完",
+            "号码验证次数过多"
+          ],
+          "summary": "这句提示明确指出该号码的验证次数受限。",
+          "steps": [
+            "确认报错特指「此电话号码」，并非整页仅提示「请稍后重试」。",
+            "停止对这个号码重复发送。Google 建议改用其他号码，请只用获准使用的号码，并由本人完成验证。"
+          ],
+          "stop": "没有合适号码时暂停。不要把重新发送、清缓存或等待到次日当成重置次数的办法。",
+          "sources": [
+            "phone"
+          ],
+          "note": "官方帮助未公布次数上限或固定恢复时间。"
+        },
+        {
+          "id": "sms-missing",
+          "title": "页面说已发送验证码，手机却没收到",
+          "aliases": [
+            "Didn’t get a text message",
+            "You didn’t get a text message",
+            "Didn’t get the code",
+            "收不到验证码",
+            "验证码没来",
+            "+86 收不到短信",
+            "收不到谷歌短信",
+            "验证码收不到",
+            "没收到验证码"
+          ],
+          "summary": "先看页面是否要求输入收到的数字码。短信有时会延迟几分钟。",
+          "steps": [
+            "核对页面上的号码尾号、区号和手机所用的 SIM 卡。确认手机有信号，短信业务正常，并检查拦截箱。",
+            "iPhone 在「设置 → 蜂窝网络」确认所用号码已启用。Android 核对 SIM 卡、飞行模式和默认短信应用。双卡手机要看短信实际使用的卡。",
+            "等几分钟。如果页面提供「接听电话」，可以选择语音来电。短信和电话费用以运营商套餐为准。",
+            "仍没收到时，问运营商「这张卡能接收平台验证短信吗？刚才有没有拦截记录？」无需告诉任何人验证码。"
+          ],
+          "stop": "如果手机打开短信编辑器要求你发出消息，转到「扫码与主动短信」。若出现次数限制，停止重发。",
+          "sources": [
+            "phone",
+            "sms",
+            "messages",
+            "iphone",
+            "carrier"
+          ],
+          "note": "普通短信能收到，验证短信仍可能单独受影响。例如北京移动的短信应急防护在生效时可能拦截验证码。请向自己的运营商核查具体业务，无需关闭全部防护。"
+        },
+        {
+          "id": "phone-format",
+          "title": "号码格式无效，或不知道 +86 怎么填",
+          "aliases": [
+            "Invalid phone number",
+            "Enter a valid phone number",
+            "请输入有效的电话号码",
+            "中国大陆区号",
+            "中国手机号格式",
+            "区号重复"
+          ],
+          "summary": "先看国家或地区代码是否已经由页面单独显示。",
+          "steps": [
+            "按实际号码所属地区选区号。中国大陆手机号对应 +86，若页面已单列 +86，号码框里按示例填本机号码，避免重复区号。",
+            "检查有无多余空格、全角数字或粘贴进来的符号。只在官方页面自行核对。"
+          ],
+          "stop": "如果正确填写后变成「此电话号码无法用于进行验证」，停止改格式，按号码被拒处理。",
+          "sources": [
+            "phone",
+            "signup"
+          ],
+          "note": "这里只核对输入格式。页面是否提供相应区号、是否接受该号码，以当次界面为准。"
+        },
+        {
+          "id": "retry-later",
+          "title": "只提示「尝试次数过多」或「请稍后重试」",
+          "aliases": [
+            "Too many attempts",
+            "Try again later",
+            "Too many failed attempts",
+            "操作太频繁",
+            "请求过多",
+            "稍后再试"
+          ],
+          "summary": "一般性的重试提示没有指明某个手机号的验证次数已耗尽。",
+          "steps": [
+            "暂停发送和刷新。页面若标出可重试的时间，按页面安排。",
+            "稍后从官方入口继续，先看是否已进入账号，避免重复创建。如果出现更具体的提示，按新提示处理。"
+          ],
+          "stop": "仍只有同一句提示时先停止尝试。只记录出现在哪一步和去掉个人信息的报错文字。",
+          "sources": [
+            "phone",
+            "signup"
+          ],
+          "note": "这是按当前提示采取的保守做法。没有找到适用于所有注册失败的统一冷却时间。"
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "title": "扫码与主动短信",
+      "hint": "扫不了、发不出或发完仍在等",
+      "cases": [
+        {
+          "id": "qr-scan",
+          "title": "电脑出现二维码，扫不出来或没有第二台设备",
+          "aliases": [
+            "Scan the QR code",
+            "Verify some info before you can continue",
+            "二维码扫不了",
+            "扫码验证",
+            "相机没反应",
+            "只有一部手机"
+          ],
+          "summary": "先确认二维码来自你本人刚发起的 Google 流程，再看手机要做什么。",
+          "steps": [
+            "保留电脑原页面。用自己手机的系统相机对准完整二维码，适当调亮电脑屏幕，擦净镜头并调整距离。",
+            "按手机上的实际提示继续。如果写着用已登录设备确认身份，这是已有账号的登录验证。",
+            "不能扫码时，查看原页面是否提供「试试其他方式」。没有第二台设备时也只选页面实际提供的选项。"
+          ],
+          "stop": "没有可用方式时暂停，不要把二维码截图发给他人代扫。若手机打开短信编辑器，按发送状态继续排查。",
+          "sources": [
+            "qr",
+            "two-step"
+          ],
+          "note": "官方资料介绍的是登录或两步验证中的扫码。新注册时是否出现二维码、下一步是否要发短信，以当次页面为准。"
+        },
+        {
+          "id": "qr-send-failed",
+          "title": "扫码后要我发短信，但发不出去",
+          "aliases": [
+            "Send SMS",
+            "Send a text message",
+            "Message not sent",
+            "扫码发短信失败",
+            "反向短信",
+            "上行短信",
+            "国际短信发送失败",
+            "未送达"
+          ],
+          "summary": "如果手机打开了短信编辑器，先确认本机能否向页面指定的目标发送短信。",
+          "steps": [
+            "确认流程由你在官方页面发起。若来源不明、目标可疑或费用不清楚，先取消发送。",
+            "iPhone 在「设置 → 蜂窝网络」确认所用号码已启用。Android 核对 SIM 卡、飞行模式和默认短信应用。双卡手机要看短信实际使用的卡。",
+            "双卡手机核对发信卡，检查信号、短信功能、套餐与余额。向运营商确认能否发送到该类号码，涉及国际短信或短码时先确认资费。",
+            "只有在确认来源、用途及费用后，才按本次页面提示自行处理。不要改发到网上找到的号码。 不要改动本次流程预填的号码和正文。"
+          ],
+          "stop": "运营商不支持或一直发送失败时停止重发，查看原页面有无其他方式。不要把短信正文或验证码发给别人。",
+          "sources": [
+            "messages",
+            "phone",
+            "phishing",
+            "iphone"
+          ],
+          "note": "这里依据手机实际出现的发送界面排查。并非每个二维码都会触发短信，也不能一概认定为国际短信。"
+        },
+        {
+          "id": "qr-pending",
+          "title": "短信已发出，回到电脑仍显示未验证",
+          "aliases": [
+            "Please return to your other device to continue",
+            "发了没反应",
+            "回到另一部设备",
+            "扫码后卡住",
+            "一直等待验证"
+          ],
+          "summary": "手机显示「已发送」只能说明发信端的状态，验证结果还要看原页面。",
+          "steps": [
+            "回到最初发起验证的浏览器标签页，查看是否出现「继续」、成功提示或具体错误。",
+            "如果手机随后提示未送达，按短信发送失败处理。若原页面明确提示已过期，只按当前官方页面提供的方式重新开始。",
+            "若手机显示已发出但页面一直没确认，可向运营商核实该类短信的投递情况和可能费用。"
+          ],
+          "stop": "没有新提示时别连续发送，也不要重复使用旧二维码。若页面提供其他验证方式，可由本人选择。",
+          "sources": [
+            "two-step",
+            "messages"
+          ],
+          "note": "用发信状态区分卡点属于现场排查，无法从手机界面判断 Google 是否收到短信或为什么未通过。"
+        },
+        {
+          "id": "qr-suspicious",
+          "title": "有人发来二维码，或索要验证码帮我注册",
+          "aliases": [
+            "可疑二维码",
+            "代扫",
+            "代注册",
+            "转发验证码",
+            "陌生短信",
+            "不是我发起的",
+            "phishing"
+          ],
+          "summary": "他人发来的验证请求可能会把你引向别人的登录或授权流程。",
+          "steps": [
+            "停止扫码、发送短信或确认登录。不要交出验证码、密码、验证链接或二维码截图。",
+            "自行打开 Google 账号页面，进入「安全性与登录」，查看近期安全事件和已登录设备。",
+            "若已泄露密码或批准了陌生请求，立即按被盗账号帮助保护账号，必要时更改密码并移除陌生设备。"
+          ],
+          "stop": "如果已经无法登录，直接使用官方账号恢复流程。任何作者或社群联系码都和 Google 验证无关。",
+          "sources": [
+            "phishing",
+            "secure",
+            "recover",
+            "recovery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "title": "付款地址与账号地区",
+      "hint": "付款资料、地区更正与 Play 商店",
+      "cases": [
+        {
+          "id": "payments-address",
+          "title": "同一国家内搬家，或只想改账单地址",
+          "aliases": [
+            "Legal address",
+            "Billing address",
+            "法定地址",
+            "账单邮寄地址",
+            "美国换州",
+            "城市变更",
+            "住址",
+            "工作地址"
+          ],
+          "summary": "先分清你要改的是支付资料上的法定地址、银行卡账单地址，还是个人住址。",
+          "steps": [
+            "同一国家内换城市或州，若要更新法定地址，在 Google 支付中心「设置」选对资料，点「地址」旁的修改，填写真实地址并保存。",
+            "若只改某张卡的账单地址，进「付款方式」，找到该卡后点「修改」，按银行登记信息更新。",
+            "若只改住址或工作地址，进 Google 账号「个人信息」的对应项目。它们主要用于个性化服务。"
+          ],
+          "stop": "如需证明材料，只在 Google 官方页面处理。若涉及跨国搬迁和新购买，先查看支付资料国家。",
+          "sources": [
+            "pay",
+            "address",
+            "settings"
+          ]
+        },
+        {
+          "id": "payments-country",
+          "title": "支付资料还是原来的国家，点修改却要新建",
+          "aliases": [
+            "Create new profile",
+            "Payments profile",
+            "Change your legal country",
+            "付款资料国家",
+            "付款地区改不了",
+            "支付国家",
+            "中国地址改不掉",
+            "HKD",
+            "改成英文",
+            "中文地址",
+            "英文地址",
+            "国际地址",
+            "账单国家"
+          ],
+          "summary": "把地址从中文改写成英文，付款资料仍属于原来的国家。跨国后在当地新购买服务，需使用对应地区的付款资料。",
+          "steps": [
+            "先在 payments.google.com 的「设置」查看当前资料和国家。若已有对应资料，先核对它。每个国家或地区只建一份个人支付资料。",
+            "因搬迁、旅行或暂居确需在当地购买新服务时，在「支付资料」的「国家/地区」旁点修改，选「创建新的支付资料」，再点「继续」。",
+            "选择实际适用的国家或地区，按官方要求填写真实地址，自行核对后提交。新建资料不会自动转移现有服务的付款。"
+          ],
+          "stop": "Google 公开资料未将新建支付资料列为注册 Gmail 或更正账号关联地区的前提。保留仍在使用的旧资料，切勿虚报地址。",
+          "sources": [
+            "pay",
+            "profiles",
+            "country",
+            "settings"
+          ],
+          "note": "仅凭显示的付款币种无法判断账号关联地区，也无法确定 Gemini 是否可用。"
+        },
+        {
+          "id": "country-association",
+          "title": "条款页显示的国家或地区与实际居住地不符",
+          "aliases": [
+            "Country version",
+            "Country association",
+            "Change your region",
+            "国家/地区版本",
+            "关联国家",
+            "改区申请",
+            "改了付款地址没申请",
+            "账号归属地",
+            "谷歌账号地区",
+            "账号地区",
+            "国家和地区",
+            "我的账号在中国"
+          ],
+          "summary": "登录后查看的条款版本反映当前账号关联地区，退出时显示的是访问地对应的版本。",
+          "steps": [
+            "登录要检查的账号，核对头像，再打开 Google 条款，查看顶部「国家/地区版本」。",
+            "与实际居住地比较。新账号按创建时所在地关联，已满一年的账号通常看过去一年常在的地方。频繁旅行通常不影响关联。VPS 所在城市不能当作住址。",
+            "若确实关联有误，打开官方更正入口。按本人实际居住地和真实原因填写。若页面要求州或其他地区信息，按实际情况选择，再由本人提交。"
+          ],
+          "stop": "显示正确就停止改区。已提交就看回执。仅编辑地址或新建付款资料，不能证明更正申请已经提交。",
+          "sources": [
+            "terms",
+            "country",
+            "request"
+          ],
+          "note": "公开说明未列出先建付款资料、先改 Play 或固定等待几天的前提。表单选项随登录后的页面而定。"
+        },
+        {
+          "id": "country-pending",
+          "title": "已申请更正地区，仍在审核或显示原地区",
+          "aliases": [
+            "Country change pending",
+            "Request submitted",
+            "改区没生效",
+            "申请已提交",
+            "更正被拒",
+            "半小时没变",
+            "收到批准邮件"
+          ],
+          "summary": "提交申请、收到处理结果和条款页显示更新是三个可以分别核对的状态。",
+          "steps": [
+            "先看当时的提交确认或 Google 通知。区分支付资料已创建、地区更正申请已收到、已批准和未批准。",
+            "确认查看的是同一账号，重新打开官方条款页核对「国家/地区版本」。若仍待处理，按回执里的时限和说明等待。",
+            "若已拒绝或已批准但显示仍有差异，按官方通知给出的复核或帮助入口处理。若条款已正确而服务仍受限，改查该服务资格。"
+          ],
+          "stop": "不要重复提交相同请求或反复创建支付资料。没有确认记录时，先核对原申请入口和账号，不能据此认定已通过。",
+          "sources": [
+            "country",
+            "terms",
+            "request"
+          ],
+          "note": "Google 提到迁居后系统自动更新可能需要约一年。这个说明不代表申请审核时间，也没有公开保证半小时内生效。"
+        },
+        {
+          "id": "play-country",
+          "title": "Play 商店国家不对，或无法更改购买地区",
+          "aliases": [
+            "Google Play country",
+            "Country and profiles",
+            "Play 账号设置",
+            "商店地区",
+            "无法完成购买",
+            "Play 改区"
+          ],
+          "summary": "Google Play 有单独的地区设置，受实际所在地、支付方式和家庭群组等条件限制。",
+          "steps": [
+            "在 Android 的 Play 商店点头像，打开「设置」→「常规」→「账号和设备偏好设置」→「国家/地区和个人资料」。",
+            "若确已迁居，核对是否身在新地区、拥有当地适用的支付方式、是否属于 Google 家人群组。首次设置或上次更改后至少需间隔 90 天。",
+            "更改前先检查余额、积分和订阅的影响。若已更改，给 Play 约 48 小时更新，再核对结果。"
+          ],
+          "stop": "仅在旅行或地区本来就正确却无法购买时，用 Play 帮助中的「与我们联系」。不要为注册 Gmail 改动家庭组或订阅。",
+          "sources": [
+            "play",
+            "profiles"
+          ],
+          "note": "这里的 90 天与 48 小时仅适用于 Play，不能用来估算账号关联地区申请的审核时间。"
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "title": "找回旧账号、登录与服务",
+      "hint": "忘记邮箱或密码、误删、被盗、停用、Gemini 或 AI Studio",
+      "cases": [
+        {
+          "id": "add-gmail",
+          "title": "能登录 Google，却没有 @gmail.com 邮箱",
+          "aliases": [
+            "Add Gmail",
+            "已有谷歌账号怎么开通 Gmail",
+            "只有第三方邮箱",
+            "没有收件箱",
+            "添加 Gmail"
+          ],
+          "summary": "用其他邮箱创建的 Google 账号可以没有 Gmail 地址。",
+          "steps": [
+            "登录目标账号，在 mail.google.com 核对当前头像。若已打开对应的收件箱，就可以直接使用。",
+            "若提示添加 Gmail，先了解影响。添加后 Gmail 地址会成为主用户名，原邮箱会变成备用邮箱，部分第三方登录可能受影响。",
+            "确定需要新地址时再按官方提示填写并验证。单位或学校账号请先向管理员确认 Gmail 是否已启用。"
+          ],
+          "stop": "只想用原邮箱登录 Google 服务时可以保留现状。未决定是否接受主用户名变更前，先不要提交。",
+          "sources": [
+            "add",
+            "signup"
+          ]
+        },
+        {
+          "id": "forgot-email",
+          "title": "找不到旧账号，忘了 Gmail 地址或用户名",
+          "aliases": [
+            "找不到账号",
+            "账号找不到",
+            "帐号找不到",
+            "找回旧账号",
+            "找回老账号",
+            "找回邮箱",
+            "忘记邮箱",
+            "邮箱地址忘了",
+            "忘记用户名",
+            "旧邮箱",
+            "找回谷歌账号",
+            "账号不存在",
+            "找不到您的 Google 账号",
+            "不知道账号",
+            "账号忘了",
+            "Gmail 账号忘了",
+            "Forgot email",
+            "Forgot username",
+            "Couldn't find your Google Account",
+            "Find your email"
+          ],
+          "summary": "以前用过 Google 服务，可以先找回原来的登录地址。仅凭「找不到账号」无法判断账号是否已删除。",
+          "steps": [
+            "先在自己仍登录的手机或浏览器里点头像，核对原来的登录邮箱。用其他邮箱注册的 Google 账号可能没有 @gmail.com 地址。不要先退出。",
+            "若仍记不清，打开「找回登录地址」，由本人在 accounts.google.com 输入关联的电话号码或辅助邮箱，再按提示填写账号登记的全名并验证身份。",
+            "出现匹配列表后，由本人选择自己的账号。找回邮箱后仍无法登录，再打开账号恢复页。公司或学校账号可联系管理员。"
+          ],
+          "stop": "没有匹配结果时，先确认用的是当时绑定的资料。不要把姓名、号码、邮箱、验证码或匹配列表发给 AI 或他人。",
+          "sources": [
+            "find-email",
+            "recover",
+            "recovery"
+          ]
+        },
+        {
+          "id": "sign-in",
+          "title": "记得邮箱，但忘记密码或无法完成登录验证",
+          "aliases": [
+            "忘了密码",
+            "忘记密码",
+            "邮箱已注册",
+            "找回账号",
+            "旧账号找回",
+            "恢复账号",
+            "账号恢复",
+            "找回密码",
+            "登不上",
+            "无法登录",
+            "两步验证失败",
+            "旧手机丢了",
+            "换手机号",
+            "辅助邮箱不能用",
+            "无法验证此账号归您所有",
+            "Forgot password",
+            "Account recovery",
+            "Try another way",
+            "couldn’t verify this account belongs to you"
+          ],
+          "summary": "先尝试恢复自己的原账号。若忘了邮箱地址，请先找回登录地址。",
+          "steps": [
+            "在自己平时登录的设备、浏览器和地点，打开下方 Google 账号恢复页。仍有设备登录着时先不要退出。",
+            "由本人在 accounts.google.com 输入登录邮箱或关联的电话号码，回答页面提出的问题。若询问旧密码，填写自己还记得的最近一次密码。无法使用旧手机时，只选择页面实际提供的其他方式。",
+            "看到重置密码提示时，由本人设置从未用于此账号的强密码。能重新登录目标账号后，再核对辅助邮箱和手机。"
+          ],
+          "stop": "恢复结果由 Google 判断。只收到验证码或恢复邮件，还不能确认登录成功。若明确提示账号停用，走停用申诉。",
+          "sources": [
+            "recovery",
+            "recovery-tips",
+            "find-email",
+            "recover"
+          ]
+        },
+        {
+          "id": "recently-deleted",
+          "title": "最近误删了自己的 Google 账号",
+          "aliases": [
+            "账号删除",
+            "账号删了",
+            "误删账号",
+            "刚删除",
+            "恢复被删除的账号",
+            "删除的谷歌账号",
+            "Google Account was deleted",
+            "recently deleted"
+          ],
+          "summary": "近期删除的 Google 账号仍可能恢复。能否找回取决于 Google 的结果，时间过久可能无法恢复。",
+          "steps": [
+            "先分清是从手机移除了账号，还是在 Google 账户中删除了整个账号。仅从设备移除时，先尝试正常登录。",
+            "确实删除了整个账号时，尽快从账号恢复页开始，由本人在 Google 页面完成所有权验证。",
+            "如果恢复成功，请设置新的专用强密码，并检查原来需要的邮件或资料是否可用。"
+          ],
+          "stop": "不要把「找不到账号」或「用户名不可用」当成删除证明。无论是否能恢复，都不要向第三方提供登录资料。",
+          "sources": [
+            "recovery",
+            "recent-delete",
+            "recovery-tips"
+          ]
+        },
+        {
+          "id": "recovery-pending",
+          "title": "账号恢复请求已收到，提示暂缓处理",
+          "aliases": [
+            "恢复请求待处理",
+            "账号恢复等待",
+            "安全性暂停",
+            "暂缓处理",
+            "恢复等待",
+            "security hold",
+            "account recovery delay"
+          ],
+          "summary": "Google 可能暂缓处理恢复请求。正在等待不等于账号已恢复，也不代表申请已被拒绝。",
+          "steps": [
+            "先核对这次恢复是否由你发起。若并非本人操作，请直接按账号安全说明检查，不点击陌生邮件里的链接。",
+            "由本人查看官方提示中的预计时间及接收通知的渠道。若预期邮件没到，可检查垃圾邮件。不要转发通知或恢复链接。",
+            "若另有本人仍登录的常用设备，可按官方说明在该设备上尝试确认身份。"
+          ],
+          "stop": "以本次 Google 提示为准，不承诺固定恢复时间，不要为催进度重复请求。",
+          "sources": [
+            "hold",
+            "recovery-tips",
+            "secure"
+          ]
+        },
+        {
+          "id": "account-compromised",
+          "title": "怀疑账号被盗，密码或辅助信息被别人改了",
+          "aliases": [
+            "登录异常",
+            "账号被盗",
+            "帐号被盗",
+            "陌生登录",
+            "密码被改",
+            "黑客入侵",
+            "账号被黑",
+            "hacked",
+            "compromised",
+            "someone changed my password"
+          ],
+          "summary": "如果出现非本人操作，请优先保护原账号。",
+          "steps": [
+            "仍能登录时，从 Google 官方账号安全说明开始，检查近期安全事件、已登录的设备和辅助联系方式，移除陌生设备并更换密码。",
+            "已无法登录时，在常用设备上自行打开 Google 账号恢复页，按提示确认身份。不要批准并非你发起的登录请求。",
+            "恢复访问后，检查 Gmail 转发规则与过滤器，并核对其他使用相同密码的服务。"
+          ],
+          "stop": "不要发出验证码、备用码或恢复链接。Google 不会打电话或发短信向你索取密码或验证码。",
+          "sources": [
+            "secure",
+            "recovery",
+            "recovery-tips"
+          ]
+        },
+        {
+          "id": "account-disabled",
+          "title": "登录时明确提示「您的账号已停用」",
+          "aliases": [
+            "Your account has been disabled",
+            "Start appeal",
+            "账号被封",
+            "账号已停用",
+            "发起申诉"
+          ],
+          "summary": "先看限制的是整个 Google 账号，还是只有某一项服务。",
+          "steps": [
+            "由账号所有者在浏览器中登录目标 Google 账号，查看具体停用说明。",
+            "如果整个账号已停用且能看到「发起申诉」，按提示提供真实情况。若只有一个产品受限，使用该产品的帮助或申诉入口。"
+          ],
+          "stop": "提交后按通知处理。部分违规类型有申诉审核次数上限，不要反复提交相同内容。",
+          "sources": [
+            "disabled"
+          ]
+        },
+        {
+          "id": "gemini",
+          "title": "能用 Gmail，Gemini 却提示地区或账号不可用",
+          "aliases": [
+            "Gemini isn’t available in your country",
+            "Gemini isn’t available for this account",
+            "Gemini 地区限制",
+            "Gemini 不支持",
+            "Gemini 无法使用"
+          ],
+          "summary": "Gemini 网页版和移动应用各有适用地区与账号条件，能登录 Gmail 只说明邮箱可用。",
+          "steps": [
+            "确认是 gemini.google.com 网页版还是手机应用，核对头像，分清个人账号和单位、学校管理的 Workspace 账号。",
+            "查对应的官方地区列表。截至 2026 年 12 月 16 日，网页版将中国大陆列为仅限 Workspace。支持简体中文不代表所有地区的个人账号都能用。",
+            "手机端另查设备和年龄要求。单位或学校账号请管理员核对服务许可及访问权限。"
+          ],
+          "stop": "若当前地区或账号不符合服务要求，停止重新注册。更改付款地址或提交地区更正都不保证获得访问资格。",
+          "sources": [
+            "gemini-web",
+            "gemini-mobile"
+          ]
+        },
+        {
+          "id": "ai-studio",
+          "title": "AI Studio 打不开、提示 403 或跳到地区列表",
+          "aliases": [
+            "Google AI Studio",
+            "403 Access Restricted",
+            "We are sorry, but you do not have access to Google AI Studio",
+            "Gemini API",
+            "AI Studio 地区不可用",
+            "FREE_TIER_VERIFICATION_REQUIRED"
+          ],
+          "summary": "打开 AI Studio 出现 403 时，先核对所在地区、服务条款和登录账号。年龄验证和项目验证各有单独提示。",
+          "steps": [
+            "先看官方支持地区列表。截至 2026 年 12 月 16 日，Google AI Studio 和 Gemini API 的列表未列中国大陆。若所在地不在列表内，先停止注册尝试。",
+            "在支持地区内，确认使用了正确的账号。AI Studio 要求年满 18 岁。若跳到年龄验证页，只通过官方流程核实年龄。",
+            "若报错为组织未授权，联系 Workspace 管理员。若提示 FREE_TIER_VERIFICATION_REQUIRED，按项目页面完成所要求的验证。其他报错查官方排查表。"
+          ],
+          "stop": "不要为消除 403 反复注册 Gmail，也不要向他人发送 API 密钥、身份证件或验证信息。",
+          "sources": [
+            "regions",
+            "studio"
+          ]
+        }
+      ]
+    }
+  ]
+}

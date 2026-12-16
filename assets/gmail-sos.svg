@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">Gmail SOS · 舅妈舅舅我</title>
+  <desc id="desc">暮色海岸上，一枚薄荷色放大镜正在查看橘黄色信封中的来信。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.12" y2="1">
+      <stop stop-color="#0a1129"/>
+      <stop offset=".38" stop-color="#173367"/>
+      <stop offset=".65" stop-color="#805686"/>
+      <stop offset=".8" stop-color="#fe976d"/>
+      <stop offset="1" stop-color="#0b1731"/>
+    </linearGradient>
+    <linearGradient id="dusk">
+      <stop offset=".14" stop-color="#090f24"/>
+      <stop offset=".58" stop-color="#0b122a" stop-opacity=".97"/>
+      <stop offset=".657" stop-color="#0e1732" stop-opacity=".85"/>
+      <stop offset=".761" stop-color="#101736" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#2e6082"/>
+      <stop offset=".38" stop-color="#183b66"/>
+      <stop offset="1" stop-color="#0b1731"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffe99e" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#ffb34c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="scale(4)">
+    <path fill="url(#sky)" d="M0 0H320V100H0Z"/>
+    <circle cx="281" cy="41" r="51" fill="url(#halo)" opacity=".55"/>
+    <g shape-rendering="crispEdges">
+      <path fill="#ffb892" opacity=".44" d="M129 53h39v1h-39zM151 51h17v-1h13v2h-30zM184 46h17v-2h11v1h5v1h7v1h-40zM266 39h27v1h-27zM287 37h9v-2h13v-2h11v5h-33zM263 52h23v1h-23z"/>
+      <path fill="#574978" d="M80 68V57h45v-5h12v-4h9v4h7v3h9v-3h5v-2h7v-3h5v3h3v3h5v3h6v4h7v2h8v-2h7v-3h10v1h5v3h18v-4h15v-3h11v-3h8v-3h6v-4h7v3h4v2h5v3h7v-4h9v20z"/>
+      <path fill="#243659" d="M64 68V44h23v4h11v4h6v3h6v1h9v-3h10v-3h6v-2h7v-2h4v-3h5v4h3v4h5v3h6v4h6v3h9v2h10v2h10v3zM258 68v-4h8v-2h11v-2h9v-2h4v-2h6v-4h5v-2h6v-4h4v-3h5v-2h4v27z"/>
+      <path fill="url(#water)" d="M0 68H320V100H0Z"/>
+      <path fill="#ffbd78" d="M165 68h67v1h-67zM176 70h44v1h-44zM194 72h14v1h-14zM180 74h19v1h-19zM185 77h8v1h-8zM172 80h15v1h-15zM174 84h7v1h-7zM288 68h23v1h-23z"/>
+      <path fill="#62adbb" d="M142 71h14v1h-14zM132 73h26v1h-26zM157 77h15v1h-15zM202 75h7v1h-7zM195 78h18v1h-18zM287 72h17v1h-17zM309 75h11v1h-11zM298 79h17v1h-17zM273 82h21v1h-21zM266 87h11v1h-11zM201 86h9v1h-9zM162 89h10v1h-10zM213 95h14v1h-14z"/>
+      <path fill="#203d61" d="M0 64h123v2h9v2h8v2h12v2h6v3h7v1h-14v2h-13v1h-10v4h-15v2H0Z"/>
+      <path fill="#0c1934" d="M0 65h120v3h10v4h5v3h8v3h8v4h7v1h8v2h-18v3h-14v2h-11v3H0ZM277 100V97h6v-4h7v-3h9v-5h4v-2h9v-4h8v21z"/>
+      <path fill="#295175" d="M277 97h6v-4h7v-3h9v-5h4v-2h9v-4h8v3h-6v3h-8v2h-5v5h-9v3h-6v3h-9z"/>
+    </g>
+    <path fill="url(#dusk)" d="M0 0H320V100H0Z"/>
+    <g shape-rendering="crispEdges">
+      <path fill="#c3f7ff" d="M120 10h1v1h-1zM157 17h1v1h-1zM133 42h1v1h-1zM186 7h1v1h-1zM227 9h1v1h-1zM274 21h1v1h-1zM304 12h1v1h-1zM268 7h1v1h-1zM163 36h1v1h-1zM213 35h1v1h-1zM310 25h1v1h-1z"/>
+      <path fill="#ffd28e" d="M142 23h1v2h2v1h-2v2h-1v-2h-2v-1h2zM285 10h1v2h2v1h-2v2h-1v-2h-2v-1h2zM226 38h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+      <path fill="#182244" d="M194 38h2v1h2v1h1v-1h2v-1h2v1h-2v1h-2v1h-1v-1h-2v-1h-2zM206 33h2v1h2v-1h2v1h-2v1h-2v-1h-2z"/>
+      <path fill="#ffda90" d="M253 8h1v2h2v1h-2v2h-1v-2h-2v-1h2zM300 42h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+      <path fill="#83eed8" d="M218 28h1v2h2v1h-2v2h-1v-2h-2v-1h2zM296 26h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+      <path fill="#0c1631" d="M222 82h72v2h-72zM231 85h49v1h-49zM237 88h28v1h-28z"/>
+      <path fill="#ffd07d" d="M224 83h16v1h-16zM248 86h13v1h-13zM232 90h15v1h-15zM243 94h8v1h-8z"/>
+      <!-- Open envelope -->
+      <path fill="#0b142d" d="M218 41h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h4v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v34h-2v2h-66v-2h-2z"/>
+      <path fill="#ac4c47" d="M220 42h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h6v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v31h-66z"/>
+      <path fill="#101b36" d="M227 18h2v-2h48v2h2v45h-52z"/>
+      <path fill="#b2cede" d="M229 18h48v43h-48z"/>
+      <path fill="#fff4d5" d="M229 18h45v41h-45z"/>
+      <path fill="#e57b51" d="M234 24h14v3h-14z"/>
+      <path fill="#566b8c" d="M234 33h36v2h-36zM234 39h23v2h-23zM234 45h30v2h-30zM234 51h26v2h-26z"/>
+      <path fill="#d86c4a" d="M220 42h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h12v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v31h-66z"/>
+      <path fill="#ffad53" d="M220 44h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v2h3v3h-30z"/>
+      <path fill="#f58b48" d="M220 64h22v4h-22zM284 44h2v29h-31V62h4v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h4z"/>
+      <path fill="#ffdb85" d="M220 72h3v-2h3v-2h4v-2h4v-2h4v-2h4v-2h4v-2h14v2h4v2h4v2h4v2h4v2h4v2h3v2h3v1h-66z"/>
+      <path fill="#ffac52" d="M220 74h3v-2h4v-2h4v-2h4v-2h4v-2h4v-2h4v-2h12v2h4v2h4v2h4v2h4v2h4v2h4v2h3v1h-66z"/>
+      <!-- Magnifier -->
+      <g transform="translate(274 50)">
+        <path fill="#09142c" d="M6 11h3V8h3V6h3v3h3v3h3v3h3v3h3v3h3v3h-2v2h-2v2h-2v2h-3v-3h-3v-3h-3v-3h-3v-3H9v-3H6z"/>
+        <path fill="#3a7398" d="M11 12h3v2h3v3h3v3h3v3h3v1h-2v2h-2v-2h-3v-3h-3v-3h-3v-3h-2z"/>
+        <path fill="#83f2d7" d="M13 11h2v2h3v3h3v3h3v3h3v2h-3v-2h-3v-3h-3v-3h-3v-3h-2z"/>
+        <path fill="#0a1531" d="M-7-17H7v2h4v2h2v2h2v4h2V7h-2v4h-2v2h-2v2H7v2H-7v-2h-4v-2h-2v-2h-2V7h-2V-7h2v-4h2v-2h2v-2h4z"/>
+        <path fill="#61d6c5" d="M-6-15H6v2h4v2h2v3h2v3h1V5h-1v3h-2v3h-2v2H6v2H-6v-2h-4v-2h-2V8h-2V5h-1V-5h1v-3h2v-3h2v-2h4z"/>
+        <path fill="#bdfff2" d="M-6-15H6v2H-5v2h-4v2h-2v4h-2V5h-2V-5h1v-3h2v-3h2v-2h4z"/>
+        <path fill="#0d274c" d="M-5-11H5v2h3v2h2v3h1V4h-1v3H8v2H5v2H-5V9h-3V7h-2V4h-1V-4h1v-3h2v-2h3z"/>
+        <path fill="#244875" d="M-8 4h3V1h3v-3h3v-3h3v-3h2v2h2v2h1v8H8v2H6v2H4v1h-8V8h-2V6h-2z"/>
+        <path fill="#81e2eb" d="M-8-3h2v-3h3v-2h3v2h-2v2h-2v2h-2v3h-2z"/>
+      </g>
+      <!-- Pixel wordmark -->
+      <path fill="#70e4d5" transform="translate(20 17)" fill-rule="evenodd" d="M0 0h5v1H1v2h3v1H1v3H0zM8 0h3v1H8zM7 1h1v5H7zM11 1h1v5h-1zM8 6h3v1H8zM14 0h1v1h1v2h1v1h1V0h1v7h-1V5h-1V4h-1V3h-1v4h-1zM22 0h4v1h-4v5h3V4h-2V3h3v4h-4V6h-1V1h1zM28 0h4v1h1v2h-1v1h1v2h-1v1h-4zM29 1v2h3V1zM29 4v2h3V4zM35 0h5v1h-4v2h3v1h-3v2h4v1h-5zM42 0h5v1h-4v2h3v1h-3v2h4v1h-5z"/>
+    </g>
+  </g>
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">
+    <text x="76" y="206" font-size="102" font-weight="800" fill="#fff5df">Gmail SOS</text>
+    <text x="76" y="306" font-size="74" font-weight="700" fill="#e4edf9" letter-spacing="4">舅妈舅舅我</text>
+  </g>
+</svg>
