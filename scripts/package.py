@@ -7,17 +7,19 @@ SKILL = ROOT / "skills/gmail-sos"
 DOWNLOADS = ROOT / "downloads"
 FIELDS = """display_name: Gmail SOS · 舅妈舅舅我
 display_name_en: Gmail SOS
-description_zh: 按报错排查 Gmail 注册、找回旧账号、手机号验证、地区及 Antigravity 登录问题。
-description_en: Diagnose Gmail signup, recovery, phone verification, account region and Antigravity sign-in issues.
-version: 1.1.0
+description_zh: 按报错排查 Gmail 注册、找回旧账号、手机号验证、地区及反重力能登录但不能用的问题。
+description_en: Diagnose Gmail signup, recovery, phone verification, account region and Antigravity sign-in and model access issues.
+version: 1.2.0
 author: 晓峰 (FONGBEE)
 examples_zh:
   - "注册 Gmail 时收不到验证码，怎么判断是收信还是发信？"
   - "记不清以前的邮箱，能找回旧账号吗？"
+  - "反重力能登录但不能用，帮我区分网络、模型和地区问题。"
   - "Gmail 能登录，但 Antigravity 显示 not eligible。"
 examples_en:
   - "Why is the SMS code missing during Gmail signup?"
   - "I forgot my old Gmail address. Which recovery page should I use?"
+  - "I signed in to Antigravity but cannot send a message."
   - "Antigravity says not eligible even though Gmail works."
 """
 

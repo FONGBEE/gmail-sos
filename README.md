@@ -4,13 +4,15 @@
 
 **Gmail 注册不了？** 看到「[此电话号码无法用于进行验证](docs/guide.md#phone-rejected)」，先查号码。页面让你输入验证码，就查[为什么收不到短信](docs/guide.md#sms-missing)。扫码后手机自动打开了短信编辑器？这次要查的是[短信为什么发不出去](docs/guide.md#qr-send-failed)。
 
-我是[晓峰 Xiaofeng（FONGBEE）](https://github.com/FONGBEE)，做外贸，也做 [AI 实战工具](https://www.dingxiaofeng.com/)。Gmail SOS 是我做的免费开源 AI Skill，收录了 Google 账号注册、+86 手机验证、旧账号找回和 Antigravity 登录的 40 种常见问题。
+我是[晓峰 Xiaofeng（FONGBEE）](https://github.com/FONGBEE)，做外贸，也做 [AI 实战工具](https://www.dingxiaofeng.com/)。Gmail SOS 是我做的免费开源 AI Skill，收录了 Google 账号注册、+86 手机验证、旧账号找回和 Antigravity 登录的 42 种常见问题。
 
 **[复制通用版给 AI](docs/universal.md)**　豆包、WorkBuddy、Gemini、ChatGPT、Claude 都可以从普通对话开始。无需安装。
 
+**[反重力能登录但不能用？](#antigravity-check)** 先对照网络，再查模型和账号资格。附[复制给 GPT 的 Computer Use 核对清单](#computer-use)。
+
 **以前注册过？先试试找回旧账号。** [忘了邮箱地址](https://accounts.google.com/signin/usernamerecovery) · [记得邮箱，但登录不了](https://accounts.google.com/signin/recovery)
 
-**[下载互动排查工具](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)**　·　[按报错查 40 种情况](docs/guide.md)　·　[下载 AI Skill](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos.zip)
+**[下载互动排查工具](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)**　·　[按报错查 42 种情况](docs/guide.md)　·　[下载 AI Skill](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos.zip)
 
 下载互动版，解压后用浏览器打开 `gmail-sos.html`，跟着问题一步步选。自查在本机完成，无需安装 AI，也不会读取你的 Google 账号。打开官方链接需要联网。
 
@@ -27,6 +29,7 @@
 | 旧账号找回 | [忘了邮箱](docs/guide.md#forgot-email) · [密码或验证问题](docs/guide.md#sign-in) · [近期误删](docs/guide.md#recently-deleted) · [恢复请求待处理](docs/guide.md#recovery-pending) · [账号被盗](docs/guide.md#account-compromised) |
 | 已有账号 | [没有 Gmail 收件箱](docs/guide.md#add-gmail) · [登录失败](docs/guide.md#sign-in) · [Gemini 不可用](docs/guide.md#gemini) · [AI Studio 提示 403](docs/guide.md#ai-studio) |
 | 账号停用或验证循环 | [反复验证身份](docs/guide.md#verification-loop) · [账号已停用](docs/guide.md#account-disabled) · [申诉审核不通过](docs/guide.md#disabled-appeal) |
+| 反重力能登录但不能用 | [发消息没反应、模型重试或额度用完](docs/guide.md#antigravity-unusable) · [买号也不行，能确定是 IP 的问题吗？](docs/guide.md#account-ownership) |
 | Antigravity（反重力） | [浏览器成功但客户端还在转圈](docs/guide.md#antigravity-login) · [not eligible 或地区不支持](docs/guide.md#antigravity-eligibility) · [扫码或年龄验证](docs/guide.md#antigravity-verification) |
 | Antigravity 报错 | [invalid_grant](docs/guide.md#antigravity-grant) · [EOF](docs/guide.md#antigravity-eof) · [context deadline exceeded](docs/guide.md#antigravity-timeout) · [Reset Onboarding](docs/guide.md#antigravity-reset) |
 
@@ -82,6 +85,48 @@
 - **反复要求验证身份。** [先分清登录和修改设置](docs/guide.md#verification-loop)。若显示尝试过多，按提示暂停。仅凭失败次数没法判断 IP 被封。
 - **明确写着账号已停用。** 从[官方停用说明](https://support.google.com/accounts/answer/40695?hl=zh-Hans)查看能否申诉。已提交就先看通知，部分违规的申诉审核有次数上限。
 
+<a id="antigravity-check"></a>
+
+## 反重力能登录但不能用，怎么查网络和账号地区？
+
+先回到 **Antigravity 客户端**。如果只有浏览器提示登录成功，客户端还在等，请看[登录没有完成](docs/guide.md#antigravity-login)。客户端已经显示你的账号，就看发出第一条消息时的提示。
+
+| 你看到的情况 | 先做这一件事 |
+| --- | --- |
+| 一直转圈，没有具体提示 | 按下方方法对照网络，保留当前登录 |
+| Model unavailable, retrying | 等倒计时自动重试。持续失败且有套餐内可用的其他模型时，再试另一个模型。[官方排障](https://antigravity.google/docs/troubleshooting/) |
+| 已达到用量上限或模型没有权限 | 按提示查额度、恢复时间和可用模型。单位账号请管理员核对许可 |
+| not eligible、Detected location CN | 先对照[官方支持地区、年龄和账号类型](https://antigravity.google/docs/faq/)，再查同一账号的条款版本 |
+| 已申请地区更正，功能仍不可用 | 先查回执。获批后分别核对条款是否更新、原操作是否恢复，别重复申请 |
+
+### 第一步，分清哪台设备在使用网络
+
+我不建议在来路不明的公用节点上登录或填表。自管网络方便检查配置。使用自有 VPS 时，先弄清客户端在本机还是远程桌面里运行。远程应用可能仍走原来的出口，换本机 Wi-Fi 不一定测得到。想学习自己维护，可以在 YouTube 搜「自建 VPS 网络排障 DNS HTTPS 超时」。视频仅供学习，不执行陌生脚本，不分享密钥。
+
+**只换一个条件。** 如果没有验证、限次、自动重试、扣费或执行任务的风险，保留同一个人账号、设备、客户端和模型。以刚才的失败为对照，换一条可信且允许使用的网络，在无文件权限的空白会话试一次同样的简短请求，例如「只回复 OK」。不方便换就记录「网络未核实」。
+
+- **只在原线路失败**，优先查该线路和客户端的网络设置。一次对照无法证明 IP 被封。
+- **两条线路都失败**，回到最早的提示。仅凭 Gmail 能收信，无法判断模型请求是否成功。
+- **换账号也失败**，先别继续花钱。卖家可能仍能找回账号，别在里面放客户资料或绑定付款方式。[已经买过账号怎么办](docs/guide.md#account-ownership)
+
+<a id="computer-use"></a>
+
+### 第二步，用 GPT 的 Computer Use 核对付款地址、账号关联和申请进度
+
+只想确认账号地区，直接查已登录的[条款版本](https://policies.google.com/terms?hl=zh-CN)，无需开通付款。想一起核对付款地址，把下面整段复制给支持浏览器操作的助手。普通聊天可以按同一份清单指路。互动版选「反重力能登录但不能用」后，也能随时复制当前排查进度。
+
+```text
+请帮我排查 Antigravity 已登录却无法使用。先区分浏览器和客户端，只看首条脱敏提示。确认正在操作哪台设备。云浏览器不能代表我本机或 VPS 的网络。
+
+在本人可信的设备、网络上，等我明确授权后，再用 Computer Use 只读核对以下页面。我本人登录并确认同一账号。不能查看时请写明未核实，告诉我自己看哪个字段。
+1. 按 https://support.google.com/googlepay/answer/7644076?hl=zh-Hans#changecountry 核对 https://payments.google.com/payments/home#settings 中所选资料的国家。区分文字、法定地址和银行卡账单地址。不创建或关闭付款资料。
+2. 在 https://policies.google.com/terms?hl=zh-CN 核对国家/地区版本，与我确认的真实居住地比较。确认是否已申请。有回执就先看状态，不重复提交。
+3. 仅在关联确实有误、确认未提交且我另行同意时，打开 https://policies.google.com/country-association-form 。按我确认的事实辅助预填可撤回、非敏感且不会自动保存的选项，回读国家和理由，停在提交前。不要用服务器城市推定住所或代选旅行。
+4. 私密资料、登录、验证、保存和提交交还给我。不要收集或复述完整地址、邮箱、付款信息、验证码、授权链接或令牌。按付款国家、账号关联、申请进度、原操作复测四项报告，分清页面实见、本人自述或未核实。最后给一个下一步。
+```
+
+例如，你确实移居美国，条款仍显示原居住地且尚未申请，才考虑按真实情况申请更正为美国。若只是洛杉矶的 VPS，保留真实资料即可。**提交后请认准确认页或通知。** 尚未收到结果就先歇一歇，不需要连续登录。获批后再测原来的操作。仍有问题可向 [Antigravity 支持](https://antigravity.google/support/)提供时间、版本、脱敏提示和对照结果。
+
 ## 谷歌账号怎么改地区？付款地址改成英文有用吗？
 
 **把地址翻译成英文不会改变国家。** 如果 Gmail 能用，只有 Gemini、AI Studio 或 Antigravity 报地区错误，先确认是哪个产品、哪个账号在报错，再核对这些地方。
@@ -109,7 +154,7 @@
 
 > 例如「我的电脑刚注册了 Google 账号。用自有 VPS，Gmail 能收信，但 Antigravity 显示 not eligible。先告诉我应该核对哪一项。」
 
-**想反复使用**　有原生技能入口时，WorkBuddy 用下表专用包，其他平台用上方的 `gmail-sos.zip` 技能包，里面有 40 条排查、来源和浏览器协助说明。别选互动工具或 GitHub 整仓源码压缩包。入口以当前客户端、套餐和管理员设置为准。
+**想反复使用**　有原生技能入口时，WorkBuddy 用下表专用包，其他平台用上方的 `gmail-sos.zip` 技能包，里面有 42 条排查、来源和浏览器协助说明。别选互动工具或 GitHub 整仓源码压缩包。入口以当前客户端、套餐和管理员设置为准。
 
 | 平台 | 怎么用 |
 | --- | --- |

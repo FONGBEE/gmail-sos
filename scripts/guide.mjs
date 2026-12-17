@@ -8,7 +8,7 @@ const count = groups.reduce((sum, group) => sum + group.cases.length, 0);
 const guide = ["# Gmail 注册不了？Google 账号和 Antigravity 登录排查表", "**Gmail SOS · 舅妈舅舅我**　由 [晓峰 Xiaofeng（FONGBEE）](https://www.dingxiaofeng.com/) 整理。"+count+" 种情况按页面提示分类，附官方帮助和技术文档。", "资料核对日期 " + checked + "　·　[下载互动自查页](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)　·　[复制给 AI](universal.md)　·　[安装与说明](../README.md)", "**保护你的账号**　验证、登录和提交都在 Google 官方页面完成。不要把号码、验证码或扫码页面发给别人。"];
 assert.equal(sources.recovery.url,"https://accounts.google.com/signin/recovery");
 assert.equal(sources["find-email"].url,"https://accounts.google.com/signin/usernamerecovery");
-guide.splice(2,0,"**从报错开始**　[+86 手机号验证失败](#phone-rejected) · [Gmail 收不到验证码](#sms-missing) · [扫码后短信发不出去](#qr-send-failed) · [谷歌账号地区不对](#country-association) · [Antigravity 登录转圈](#antigravity-login) · [not eligible](#antigravity-eligibility)","**以前有账号？** 先试试[找回登录邮箱]("+sources["find-email"].url+")或[恢复 Google 账号]("+sources.recovery.url+")。仍有设备登录着时先不要退出。");
+guide.splice(2,0,"**从报错开始**　[+86 手机号验证失败](#phone-rejected) · [Gmail 收不到验证码](#sms-missing) · [扫码后短信发不出去](#qr-send-failed) · [谷歌账号地区不对](#country-association) · [反重力能登录但不能用](#antigravity-unusable) · [Antigravity 登录转圈](#antigravity-login) · [not eligible](#antigravity-eligibility)","**以前有账号？** 先试试[找回登录邮箱]("+sources["find-email"].url+")或[恢复 Google 账号]("+sources.recovery.url+")。仍有设备登录着时先不要退出。");
 assert.match(checked, /^\d{4}-\d{2}-\d{2}$/);
 assert.deepEqual(groups.map(g=>g.id),["start","phone","qr","region","access","antigravity"]);
 for(const group of groups){
@@ -34,7 +34,7 @@ for(const group of groups){
   }
 }
 assert.deepEqual([...used].sort(),Object.keys(sources).sort());
-for(const id of ["forgot-email","sign-in","recently-deleted","recovery-pending","account-compromised","sms-missing","phone-rejected","phone-limit","qr-send-failed","qr-pending","country-association","country-pending","payments-country","gemini","ai-studio","phone-optional","verification-loop","disabled-appeal","antigravity-login","antigravity-eligibility","antigravity-verification","antigravity-grant","antigravity-eof","antigravity-timeout","antigravity-reset"])assert(seen.has(id),id);
+for(const id of ["account-ownership","antigravity-unusable","forgot-email","sign-in","recently-deleted","recovery-pending","account-compromised","sms-missing","phone-rejected","phone-limit","qr-send-failed","qr-pending","country-association","country-pending","payments-country","gemini","ai-studio","phone-optional","verification-loop","disabled-appeal","antigravity-login","antigravity-eligibility","antigravity-verification","antigravity-grant","antigravity-eof","antigravity-timeout","antigravity-reset"])assert(seen.has(id),id);
 const content = '<a id="top"></a>\n\n'+guide.join("\n\n")+"\n";
 const chat = readFileSync(path("docs/universal.md"),"utf8");
 const parts = chat.split("```");

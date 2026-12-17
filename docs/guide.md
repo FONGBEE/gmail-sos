@@ -2,13 +2,13 @@
 
 # Gmail 注册不了？Google 账号和 Antigravity 登录排查表
 
-**Gmail SOS · 舅妈舅舅我**　由 [晓峰 Xiaofeng（FONGBEE）](https://www.dingxiaofeng.com/) 整理。40 种情况按页面提示分类，附官方帮助和技术文档。
+**Gmail SOS · 舅妈舅舅我**　由 [晓峰 Xiaofeng（FONGBEE）](https://www.dingxiaofeng.com/) 整理。42 种情况按页面提示分类，附官方帮助和技术文档。
 
-**从报错开始**　[+86 手机号验证失败](#phone-rejected) · [Gmail 收不到验证码](#sms-missing) · [扫码后短信发不出去](#qr-send-failed) · [谷歌账号地区不对](#country-association) · [Antigravity 登录转圈](#antigravity-login) · [not eligible](#antigravity-eligibility)
+**从报错开始**　[+86 手机号验证失败](#phone-rejected) · [Gmail 收不到验证码](#sms-missing) · [扫码后短信发不出去](#qr-send-failed) · [谷歌账号地区不对](#country-association) · [反重力能登录但不能用](#antigravity-unusable) · [Antigravity 登录转圈](#antigravity-login) · [not eligible](#antigravity-eligibility)
 
 **以前有账号？** 先试试[找回登录邮箱](https://accounts.google.com/signin/usernamerecovery)或[恢复 Google 账号](https://accounts.google.com/signin/recovery)。仍有设备登录着时先不要退出。
 
-资料核对日期 2026-12-16　·　[下载互动自查页](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)　·　[复制给 AI](universal.md)　·　[安装与说明](../README.md)
+资料核对日期 2026-12-17　·　[下载互动自查页](https://github.com/FONGBEE/gmail-sos/raw/refs/heads/main/downloads/gmail-sos-web.zip)　·　[复制给 AI](universal.md)　·　[安装与说明](../README.md)
 
 **保护你的账号**　验证、登录和提交都在 Google 官方页面完成。不要把号码、验证码或扫码页面发给别人。
 
@@ -41,7 +41,7 @@
 **付款地址与账号地区**
 
 - [同一国家内搬家，或只想改账单地址](#payments-address)
-- [支付资料还是原来的国家，点修改却要新建](#payments-country)
+- [付款地址是中文，要改成英文或美国地址吗？](#payments-country)
 - [条款页显示的国家或地区与实际居住地不符](#country-association)
 - [已申请更正地区，仍在审核或显示原地区](#country-pending)
 - [Play 商店国家不对，或无法更改购买地区](#play-country)
@@ -59,9 +59,11 @@
 - [AI Studio 打不开、提示 403 或跳到地区列表](#ai-studio)
 - [一直提示「请验证您的身份」，验证完又回到原页](#verification-loop)
 - [账号停用申诉审核中，或提示申诉未获批准](#disabled-appeal)
+- [买号也不行，换账号还是用不了，能确定是网络问题吗？](#account-ownership)
 
 **Antigravity 登录与验证**
 
+- [Antigravity（反重力）能登录但不能用，发消息没反应](#antigravity-unusable)
 - [Antigravity 登录转圈，浏览器成功但客户端没反应](#antigravity-login)
 - [Antigravity 提示 not eligible、地区不支持或 Detected location CN](#antigravity-eligibility)
 - [Antigravity 扫码、年龄或自拍视频验证过不去](#antigravity-verification)
@@ -350,19 +352,19 @@ Google 对每个号码能创建的账号数设有限制，无法仅凭这句提�
 
 <a id="payments-country"></a>
 
-### 支付资料还是原来的国家，点修改却要新建
+### 付款地址是中文，要改成英文或美国地址吗？
 
 把地址从中文改写成英文，付款资料仍属于原来的国家。跨国后在当地新购买服务，需使用对应地区的付款资料。
 
-1. 先在 payments.google.com 的「设置」查看当前资料和国家。若已有对应资料，先核对它。每个国家或地区只建一份个人支付资料。
+1. 在「支付中心设置」确认选中的是哪份资料，先看「国家/地区」。如果担心反重力的地区资格，单独打开同一账号的服务条款看「国家/地区版本」。两者无需强行统一。
 2. 因搬迁、旅行或暂居确需在当地购买新服务时，在「支付资料」的「国家/地区」旁点修改，选「创建新的支付资料」，再点「继续」。
 3. 选择实际适用的国家或地区，按官方要求填写真实地址，自行核对后提交。新建资料不会自动转移现有服务的付款。
 
 **下一步**　Google 公开资料未将新建支付资料列为注册 Gmail 或更正账号关联地区的前提。保留仍在使用的旧资料，切勿虚报地址。
 
-> 仅凭显示的付款币种无法判断账号关联地区，也无法确定 Gemini 是否可用。
+> 例如搬到美国后确有当地购买需求，先查有无美国付款资料。只有服务器在美国时，不按机房位置填美国地址。若只是核对账号资格，不必新建付款资料。
 
-[法定地址、国家与银行卡账单地址](https://support.google.com/googlepay/answer/7644076?hl=zh-Hans#changecountry) · [管理个人支付资料](https://support.google.com/googlepay/answer/7644003?hl=zh-Hans) · [账号关联地区的判定与更正](https://policies.google.com/faq?hl=zh-CN) · [支付中心设置（需登录）](https://payments.google.com/payments/home#settings)　[回到目录](#top)
+[法定地址、国家与银行卡账单地址](https://support.google.com/googlepay/answer/7644076?hl=zh-Hans#changecountry) · [管理个人支付资料](https://support.google.com/googlepay/answer/7644003?hl=zh-Hans) · [账号关联地区的判定与更正](https://policies.google.com/faq?hl=zh-CN) · [支付中心设置（需登录）](https://payments.google.com/payments/home#settings) · [Google 条款与国家/地区版本](https://policies.google.com/terms?hl=zh-CN)　[回到目录](#top)
 
 <a id="country-association"></a>
 
@@ -372,7 +374,7 @@ Google 对每个号码能创建的账号数设有限制，无法仅凭这句提�
 
 1. 登录要检查的账号，核对头像，再打开 Google 条款，查看顶部「国家/地区版本」。
 2. 与实际居住地比较。新账号按创建时所在地关联，已满一年的账号通常看过去一年常在的地方。频繁旅行通常不影响关联。VPS 所在城市不能当作住址。
-3. 若确实关联有误，打开官方更正入口。按本人实际居住地和真实原因填写。若页面要求州或其他地区信息，按实际情况选择，再由本人提交。
+3. 确认关联错误且尚未提出申请，才打开官方更正入口。按实际居住地和真实原因填写。若页面要求州或其他信息，按实际情况选择，核对后由本人提交。
 
 **下一步**　显示正确就停止改区。已提交就看回执。仅编辑地址或新建付款资料，不能证明更正申请已经提交。
 
@@ -568,7 +570,38 @@ Gemini 网页版和移动应用各有适用地区与账号条件，能登录 Gma
 
 [账号停用与申诉](https://support.google.com/accounts/answer/40695?hl=zh-Hans)　[回到目录](#top)
 
+<a id="account-ownership"></a>
+
+### 买号也不行，换账号还是用不了，能确定是网络问题吗？
+
+两个账号都失败，只能说明现象重复。设备、客户端、网络、产品资格或服务状态都可能是共同因素。先别继续花钱。
+
+1. 停止用来源不明的账号处理邮件、客户资料或付款。对方可能仍有恢复权限。不要把登录信息交给卖家或 AI，也不要尝试接管他人的账号。
+2. 如果自己的密码曾给过别人或在别处重复使用，先在可信设备保护本人的账号，检查近期安全活动与登录设备。
+3. 用本人掌控且符合产品要求的账号观察原报错。若无验证、限次或扣费风险，保持同一设备、客户端和操作，只换一条可信网络对照。没有条件对照就把网络记为未核实。
+
+**下一步**　只在原线路失败，优先查该线路。两边都失败就按具体提示排查服务资格、配额或客户端。单凭换号失败无法判断 IP 信誉。
+
+[保护可能被盗用的账号](https://support.google.com/accounts/answer/6294825?hl=zh-Hans) · [Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 账号、年龄和可用地区](https://antigravity.google/docs/faq/)　[回到目录](#top)
+
 ## Antigravity 登录与验证
+
+<a id="antigravity-unusable"></a>
+
+### Antigravity（反重力）能登录但不能用，发消息没反应
+
+先看原客户端有没有显示目标账号。若只有浏览器提示成功，回到登录窗口排查。客户端已有账号时，第一条失败提示最有用。
+
+1. 没有明确提示时，保留当前会话。只用自己的账号，在允许使用且可信的网络上对照。保持设备、客户端、模型和操作一致，仅换网络。没有验证、限次或付费风险时，可在空白会话各试一次「只回复 OK」。
+2. 只在原线路失败，优先查这条线路和客户端的网络设置。两边都失败，先查报错。自有 VPS 要确认应用实际运行在哪台机器。远程应用可能根本没换出口。能打开 Gmail 也不能证明模型请求能到达。
+3. 看到 Model unavailable, retrying，先等自动重试。持续失败时可试同一套餐内可用的其他模型。若明确提示用量已达上限，按提示等恢复。遇到 not eligible 或地区提示，再核对年龄、账号类型和组织许可。
+4. 需要排查地区时，让支持 Computer Use 的 GPT 经你授权核对支付中心的国家、同一账号的条款版本和申请回执。中文地址不能说明关联出错。只有关联确有误且未申请时才按真实情况更正，由本人最终提交。
+
+**下一步**　仍不行也别着急。记录客户端版本、时间、脱敏提示和两条线路各自的结果，交给官方支持。不要用买号判断 IP 是否被封。
+
+> 不建议在陌生共享节点上登录。想学习自建网络维护，可以在 YouTube 搜「自建 VPS 网络排障 DNS HTTPS 超时」。自管方便查配置，不能保证服务可用。不要照抄来历不明的脚本。
+
+[Antigravity App 登录排查](https://antigravity.google/docs/troubleshooting/) · [Antigravity 账号、年龄和可用地区](https://antigravity.google/docs/faq/) · [Antigravity 官方支持](https://antigravity.google/support/) · [支付中心设置（需登录）](https://payments.google.com/payments/home#settings) · [法定地址、国家与银行卡账单地址](https://support.google.com/googlepay/answer/7644076?hl=zh-Hans#changecountry) · [Google 条款与国家/地区版本](https://policies.google.com/terms?hl=zh-CN) · [账号关联地区的判定与更正](https://policies.google.com/faq?hl=zh-CN)　[回到目录](#top)
 
 <a id="antigravity-login"></a>
 

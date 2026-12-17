@@ -1,4 +1,4 @@
 interface:
   display_name: "Gmail SOS · 舅妈舅舅我"
-  short_description: "排查 Gmail 注册、短信、找回旧账号、地区和 Antigravity 登录"
+  short_description: "排查 Gmail 注册、短信、找回旧账号、地区和反重力登录后无法使用"
   default_prompt: "请用 $gmail-sos 根据我的报错或自查摘要接着排查，先核实能查的部分，再告诉我下一步。"
